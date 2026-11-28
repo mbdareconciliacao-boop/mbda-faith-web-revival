@@ -1,20 +1,21 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-11-27T19:22:06.948092+00:00",
-  "total_articles": 4,
+  "last_updated": "2026-11-28T17:58:04.442356+00:00",
+  "total_articles": 13,
   "sources": [
     "Folha Gospel",
+    "Gospel Prime",
     "Radio 93 - Giro Cristão"
   ],
   "articles": [
     {
-      "title": "Cristãos engajados com a Bíblia apresentam maior disposição para ajudar o próximo, diz estudo",
-      "summary": "Pesquisa aponta que 51% dos cristãos praticantes têm alto amor contributivo. Relatório reforça ensinamento de Tiago 1:22 sobre a importância de colocar os princípios bíblicos em prática O contato regu...",
-      "source": "Folha Gospel",
-      "url": "https://folhagospel.com/cristaos-engajados-com-a-biblia-apresentam-maior-disposicao-para-ajudar-o-proximo-diz-estudo/",
+      "title": "Camila Campos lança devocional escrito após 52 dias de internação contra o câncer",
+      "summary": "A experiência de passar 52 dias internada em uma unidade hospitalar serviu de inspiração para a mais recente obra literária da cantora gospel, psicóloga e escritora Camila Campos. Intitulado “52 Dias ...",
+      "source": "Gospel Prime",
+      "url": "https://goodprime.co/camila-campos-devocional-internacao-cancer-140008/",
       "category": "Notícias Cristãs",
-      "image_url": "https://folhagospel.com/wp-content/uploads/2022/12/1669924095_1669924094-Voluntaria-abracando-crista1.webp",
-      "date": "2026-11-27T15:22:18+00:00",
+      "image_url": "https://goodprime.co/wp-content/uploads/cantora-gospel-camila-campos-da-a-luz.jpg",
+      "date": "2026-11-27T20:17:13+00:00",
       "publication_date_verified": true
     },
     {
@@ -45,6 +46,96 @@
       "category": "Notícias Cristãs",
       "image_url": "",
       "date": "2026-11-27T10:51:43+00:00",
+      "publication_date_verified": true
+    },
+    {
+      "title": "Líderes evangélicos enfrentam dificuldades financeiras após derrota de Flávio Bolsonaro",
+      "summary": "Problemas envolvem dívidas tributárias, cobranças judiciais e prejuízos bancários. Líderes religiosos apoiaram a candidatura do senador em diferentes momentos da campanha. Três importantes lideranças ...",
+      "source": "Folha Gospel",
+      "url": "https://folhagospel.com/lideres-evangelicos-enfrentam-dificuldades-financeiras-apos-derrota-de-flavio-bolsonaro/",
+      "category": "Notícias Cristãs",
+      "image_url": "https://folhagospel.com/wp-content/uploads/2026/11/malafaia-valdomiro-rrsoares-edirmacedo1-e1795704864647.jpg",
+      "date": "2026-11-26T16:20:00+00:00",
+      "publication_date_verified": true
+    },
+    {
+      "title": "Pastor é morto a facadas durante culto em Goiás; suspeito diz que queria assumir liderança",
+      "summary": "Crime ocorreu na Igreja Evangélica Pentecostal Luz e Vida. Vítima de 61 anos recebeu socorro do Samu, mas não resistiu aos golpes de faca sofridos no templo Uma tragédia abalou a comunidade cristã de ...",
+      "source": "Folha Gospel",
+      "url": "https://folhagospel.com/pastor-e-morto-a-facadas-durante-culto-em-goias-suspeito-diz-que-queria-assumir-lideranca/",
+      "category": "Notícias Cristãs",
+      "image_url": "https://folhagospel.com/wp-content/uploads/2026/11/Homem-com-algemas.jpg",
+      "date": "2026-11-26T14:19:19+00:00",
+      "publication_date_verified": true
+    },
+    {
+      "title": "Petição contra show de drag queen já tem mais de 100 mil assinaturas após polêmico cartaz com Jesus",
+      "summary": "Petição com 75 mil assinaturas exige cancelamento de show drag em Londres após uso de imagem ofensiva do Menino Jesus em divulgação. Entenda a polêmica. The post Petição contra show de drag queen já t...",
+      "source": "Folha Gospel",
+      "url": "https://folhagospel.com/peticao-exige-cancelamento-de-show-drag-em-londres-apos-polemica-religiosa/",
+      "category": "Notícias Cristãs",
+      "image_url": "https://folhagospel.com/wp-content/uploads/2026/11/peticao-exige-cancelamento-de-show-drag-em-londres-apos-polemica-religiosa-e1795701374121.webp",
+      "date": "2026-11-26T13:56:43+00:00",
+      "publication_date_verified": true
+    },
+    {
+      "title": "Pastor chinês de 70 anos permanece preso sem sentença",
+      "summary": "Esposa do pastor também está presa. The post Pastor chinês de 70 anos permanece preso sem sentença appeared first on Rádio 93FM-RJ.",
+      "source": "Radio 93 - Giro Cristão",
+      "url": "https://radio93.com.br/noticias/giro-cristao/pastor-chines-de-70-anos-permanece-preso-sem-sentenca/",
+      "category": "Notícias Cristãs",
+      "image_url": "",
+      "date": "2026-11-26T11:01:31+00:00",
+      "publication_date_verified": true
+    },
+    {
+      "title": "Pesquisa revela que cada vez mais jovens aguardam pelo casamento para ter relação sexual",
+      "summary": "Mudança de comportamento chamou atenção de pesquisadores. The post Pesquisa revela que cada vez mais jovens aguardam pelo casamento para ter relação sexual appeared first on Rádio 93FM-RJ.",
+      "source": "Radio 93 - Giro Cristão",
+      "url": "https://radio93.com.br/noticias/giro-cristao/pesquisa-revela-que-cada-vez-mais-jovens-aguardam-pelo-casamento-para-ter-relacao-sexual/",
+      "category": "Notícias Cristãs",
+      "image_url": "",
+      "date": "2026-11-26T10:58:44+00:00",
+      "publication_date_verified": true
+    },
+    {
+      "title": "Jovens cristãs são agredidas na Índia",
+      "summary": "Moradores de uma comunidade acusaram de tentativa de conversão de criança. The post Jovens cristãs são agredidas na Índia appeared first on Rádio 93FM-RJ.",
+      "source": "Radio 93 - Giro Cristão",
+      "url": "https://radio93.com.br/noticias/giro-cristao/jovens-cristas-sao-agredidas-na-india/",
+      "category": "Notícias Cristãs",
+      "image_url": "",
+      "date": "2026-11-26T10:55:38+00:00",
+      "publication_date_verified": true
+    },
+    {
+      "title": "Bíblia 365 Cronológica: Um jeito envolvente de ler a Bíblia toda em um ano, dedicando apenas quinze minutos por dia",
+      "summary": "Lançamento da Editora Mundo Cristão, a nova “Bíblia 365 Cronológica” organiza capítulos na ordem em que os eventos aconteceram, facilitando o aprendizado Ler a Bíblia inteira em um ano pode parecer um...",
+      "source": "Folha Gospel",
+      "url": "https://folhagospel.com/biblia-365-cronologica-um-jeito-envolvente-de-ler-a-biblia-toda-em-um-ano-dedicando-apenas-quinze-minutos-por-dia/",
+      "category": "Notícias Cristãs",
+      "image_url": "https://folhagospel.com/wp-content/uploads/2026/11/Biblia-365-Cronologica.jpg",
+      "date": "2026-11-25T22:29:15+00:00",
+      "publication_date_verified": true
+    },
+    {
+      "title": "Após saída da Universal, Band negocia horários da madrugada com R.R. Soares",
+      "summary": "Emissora busca reduzir o impacto financeiro da saída da Igreja Universal, que pagava cerca de R$ 4 milhões mensais para ocupar seis horas da grade. A Band iniciou conversas com o missionário R.R. Soar...",
+      "source": "Folha Gospel",
+      "url": "https://folhagospel.com/apos-saida-da-universal-band-negocia-horarios-da-madrugada-com-r-r-soares/",
+      "category": "Notícias Cristãs",
+      "image_url": "https://folhagospel.com/wp-content/uploads/2026/06/R.R.-Soares-Foto-Reproducao.jpg",
+      "date": "2026-11-25T20:30:37+00:00",
+      "publication_date_verified": true
+    },
+    {
+      "title": "Justiça dá prazo para Prefeitura de São Paulo e Igreja Universal resolverem pendências ligadas ao Templo de Salomão",
+      "summary": "Decisão estabelece 30 dias para cumprimento de obrigações previstas em acordo de 2018. Terreno destinado à construção de moradias populares continua vazio, e Ministério Público aponta divergências na ...",
+      "source": "Folha Gospel",
+      "url": "https://folhagospel.com/justica-da-prazo-para-prefeitura-de-sao-paulo-e-igreja-universal-resolverem-pendencias-ligadas-ao-templo-de-salomao/",
+      "category": "Notícias Cristãs",
+      "image_url": "https://folhagospel.com/wp-content/uploads/2026/09/image-23-e1790168945428.png",
+      "date": "2026-11-25T20:26:11+00:00",
       "publication_date_verified": true
     }
   ]
