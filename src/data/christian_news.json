@@ -1,61 +1,40 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-11-29T18:30:13.316787+00:00",
-  "total_articles": 5,
+  "last_updated": "2026-11-30T23:09:07.436060+00:00",
+  "total_articles": 3,
   "sources": [
     "Folha Gospel",
-    "Gospel Prime",
     "Radio 93 - Giro Cristão"
   ],
   "articles": [
     {
-      "title": "Camila Campos lança devocional escrito após 52 dias de internação contra o câncer",
-      "summary": "A experiência de passar 52 dias internada em uma unidade hospitalar serviu de inspiração para a mais recente obra literária da cantora gospel, psicóloga e escritora Camila Campos. Intitulado “52 Dias ...",
-      "source": "Gospel Prime",
-      "url": "https://goodprime.co/camila-campos-devocional-internacao-cancer-140008/",
-      "category": "Notícias Cristãs",
-      "image_url": "https://goodprime.co/wp-content/uploads/cantora-gospel-camila-campos-da-a-luz.jpg",
-      "date": "2026-11-27T20:17:13+00:00",
-      "publication_date_verified": true
-    },
-    {
-      "title": "Cristãos engajados com a Bíblia apresentam maior disposição para ajudar o próximo, diz estudo",
-      "summary": "Pesquisa aponta que 51% dos cristãos praticantes têm alto amor contributivo. Relatório reforça ensinamento de Tiago 1:22 sobre a importância de colocar os princípios bíblicos em prática O contato regu...",
+      "title": "Novo relatório revela o preço que os cristãos na Índia pagam por sua fé",
+      "summary": "Relatos incluem agressões graves, tentativas de incêndio e prisões de pastores após ataques Um relatório divulgado na sexta-feira, 27, pela campanha da sociedade civil Karwan-e-Mohabbat (Caravana do A...",
       "source": "Folha Gospel",
-      "url": "https://folhagospel.com/cristaos-engajados-com-a-biblia-apresentam-maior-disposicao-para-ajudar-o-proximo-diz-estudo/",
+      "url": "https://folhagospel.com/novo-relatorio-revela-o-preco-que-os-cristaos-na-india-pagam-por-sua-fe/",
       "category": "Notícias Cristãs",
-      "image_url": "https://folhagospel.com/wp-content/uploads/2022/12/1669924095_1669924094-Voluntaria-abracando-crista1.webp",
-      "date": "2026-11-27T15:22:18+00:00",
+      "image_url": "https://folhagospel.com/wp-content/uploads/2026/04/image-20-e1776642417205.png",
+      "date": "2026-11-30T15:58:56+00:00",
       "publication_date_verified": true
     },
     {
-      "title": "Israel prepara celebração de 2 mil anos de batismo de Jesus",
-      "summary": "Israel e Jordânia estão juntos em evento histórico. The post Israel prepara celebração de 2 mil anos de batismo de Jesus appeared first on Rádio 93FM-RJ.",
+      "title": "Pesquisa revela mudança no perfil religioso da América Latina nos próximos anos",
+      "summary": "Dados são de projeção do Pew Research Center. The post Pesquisa revela mudança no perfil religioso da América Latina nos próximos anos appeared first on Rádio 93FM-RJ.",
       "source": "Radio 93 - Giro Cristão",
-      "url": "https://radio93.com.br/noticias/giro-cristao/israel-prepara-celebracao-de-2-mil-anos-de-batismo-de-jesus/",
+      "url": "https://radio93.com.br/noticias/giro-cristao/pesquisa-revela-mudanca-no-perfil-religioso-da-america-latina-nos-proximos-anos/",
       "category": "Notícias Cristãs",
       "image_url": "",
-      "date": "2026-11-27T11:02:49+00:00",
+      "date": "2026-11-30T10:55:17+00:00",
       "publication_date_verified": true
     },
     {
-      "title": "YouVersion lança aplicativo bíblico para adolescentes",
-      "summary": "Bible Loop tem jogos, lições e dinâmicas. The post YouVersion lança aplicativo bíblico para adolescentes appeared first on Rádio 93FM-RJ.",
+      "title": "Igreja é atacada e demolida na Índia",
+      "summary": "Templo foi danificado em um dia e derrubado no outro. The post Igreja é atacada e demolida na Índia appeared first on Rádio 93FM-RJ.",
       "source": "Radio 93 - Giro Cristão",
-      "url": "https://radio93.com.br/noticias/giro-cristao/youversion-lanca-aplicativo-biblico-para-adolescentes/",
+      "url": "https://radio93.com.br/noticias/giro-cristao/igreja-e-atacada-e-demolida-na-india/",
       "category": "Notícias Cristãs",
       "image_url": "",
-      "date": "2026-11-27T10:58:47+00:00",
-      "publication_date_verified": true
-    },
-    {
-      "title": "Cristão é morto ao ser lançado de barco em Uganda",
-      "summary": "Muçulmanos se irritaram com pregação do Evangelho. The post Cristão é morto ao ser lançado de barco em Uganda appeared first on Rádio 93FM-RJ.",
-      "source": "Radio 93 - Giro Cristão",
-      "url": "https://radio93.com.br/noticias/giro-cristao/cristao-e-morto-ao-ser-lancado-de-barco-em-uganda/",
-      "category": "Notícias Cristãs",
-      "image_url": "",
-      "date": "2026-11-27T10:51:43+00:00",
+      "date": "2026-11-30T10:52:08+00:00",
       "publication_date_verified": true
     }
   ]
