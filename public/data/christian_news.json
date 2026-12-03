@@ -1,121 +1,29 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-02T07:33:08.326324+00:00",
-  "total_articles": 11,
+  "last_updated": "2026-12-03T12:17:13.483422+00:00",
+  "total_articles": 2,
   "sources": [
-    "Folha Gospel",
-    "Gospel Prime",
     "Radio 93 - Giro Cristão"
   ],
   "articles": [
     {
-      "title": "Ex-animador da Disney afirma que executivos pediram a inclusão de animais homossexuais na Arca de Noé",
-      "summary": "Um ex-artista de animação da Disney que trabalhou em “O Rei Leão” e outros clássicos da Disney afirmou que executivos do estúdio lhe pediram certa vez para incluir casais de animais do mesmo sexo em s...",
-      "source": "Folha Gospel",
-      "url": "https://folhagospel.com/ex-animador-da-disney-afirma-que-executivos-pediram-a-inclusao-de-animais-homossexuais-na-arca-de-noe/",
-      "category": "Notícias Cristãs",
-      "image_url": "https://folhagospel.com/wp-content/uploads/2026/12/image.png",
-      "date": "2026-12-01T20:28:17+00:00",
-      "publication_date_verified": true
-    },
-    {
-      "title": "Cristãos proibidos de realizar cultos domésticos na Indonésia",
-      "summary": "Segundo fontes, muçulmanos de uma aldeia na província de Riau, na Indonésia, impediram cristãos de realizar cultos religiosos na casa de um membro da congregação no início deste mês. Um pequeno grupo ...",
-      "source": "Folha Gospel",
-      "url": "https://folhagospel.com/cristaos-proibidos-de-realizar-cultos-domesticos-na-indonesia/",
-      "category": "Notícias Cristãs",
-      "image_url": "https://folhagospel.com/wp-content/uploads/2023/06/Igreja-protestante-na-Indonesia-Foto-Canva-Pro.jpg",
-      "date": "2026-12-01T13:34:20+00:00",
-      "publication_date_verified": true
-    },
-    {
-      "title": "Homem cristão morre afogado após ser jogado de barco em lago de Uganda",
-      "summary": "Um homem de 32 anos perdeu a vida após ser atirado em um lago por cinco passageiros durante uma viagem em Uganda após pregar o Evangelho Gilbert Musede, membro da Discipleship Church of Christ e resid...",
-      "source": "Folha Gospel",
-      "url": "https://folhagospel.com/homem-cristao-morre-afogado-apos-ser-jogado-de-barco-em-lago-de-uganda/",
-      "category": "Notícias Cristãs",
-      "image_url": "https://folhagospel.com/wp-content/uploads/2023/01/Bandeira-de-Uganda-Foto-Canva-Pro.jpg",
-      "date": "2026-12-01T13:20:01+00:00",
-      "publication_date_verified": true
-    },
-    {
-      "title": "Brasil tem 238 cidades com mais evangélicos que católicos",
-      "summary": "Rio de Janeiro concentra maior parte dos municípios. The post Brasil tem 238 cidades com mais evangélicos que católicos appeared first on Rádio 93FM-RJ.",
+      "title": "Diminui número de americanos que conhecem relato bíblico do Natal",
+      "summary": "Celebração da data continua popular. The post Diminui número de americanos que conhecem relato bíblico do Natal appeared first on Rádio 93FM-RJ.",
       "source": "Radio 93 - Giro Cristão",
-      "url": "https://radio93.com.br/noticias/giro-cristao/brasil-tem-238-cidades-com-mais-evangelicos-que-catolicos/",
+      "url": "https://radio93.com.br/noticias/giro-cristao/diminui-numero-de-americanos-que-conhecem-relato-biblico-do-natal/",
       "category": "Notícias Cristãs",
       "image_url": "",
-      "date": "2026-12-01T11:19:39+00:00",
+      "date": "2026-12-03T11:16:13+00:00",
       "publication_date_verified": true
     },
     {
-      "title": "Reunião de oração no Zoom é invadida na Inglaterra",
-      "summary": "Invasores entraram com conteúdo abusivo e ofensivo. The post Reunião de oração no Zoom é invadida na Inglaterra appeared first on Rádio 93FM-RJ.",
+      "title": "Tribunal anula condenação de cristão por oração silenciosa na Inglaterra",
+      "summary": "Veterano do exército orou próximo a uma clínica de aborto. The post Tribunal anula condenação de cristão por oração silenciosa na Inglaterra appeared first on Rádio 93FM-RJ.",
       "source": "Radio 93 - Giro Cristão",
-      "url": "https://radio93.com.br/noticias/giro-cristao/reuniao-de-oracao-no-zoom-e-invadida-na-inglaterra/",
+      "url": "https://radio93.com.br/noticias/giro-cristao/tribunal-anula-condenacao-de-cristao-por-oracao-silenciosa-na-inglaterra/",
       "category": "Notícias Cristãs",
       "image_url": "",
-      "date": "2026-12-01T11:13:44+00:00",
-      "publication_date_verified": true
-    },
-    {
-      "title": "Ex-pregador islâmico é preso no Egito após se converter ao Evangelho",
-      "summary": "Toda família também foi presa. The post Ex-pregador islâmico é preso no Egito após se converter ao Evangelho appeared first on Rádio 93FM-RJ.",
-      "source": "Radio 93 - Giro Cristão",
-      "url": "https://radio93.com.br/noticias/giro-cristao/ex-pregador-islamico-e-preso-no-egito-apos-se-converter-ao-evangelho/",
-      "category": "Notícias Cristãs",
-      "image_url": "",
-      "date": "2026-12-01T11:08:49+00:00",
-      "publication_date_verified": true
-    },
-    {
-      "title": "Cristã irá a julgamento por orar em silêncio perto de clínica de aborto",
-      "summary": "Por meio de suas redes sociais, a ativista cristã Isabel Vaughan-Spruce revelou nesta quarta-feira (25) que será levada a julgamento no Reino Unido sob a acusação de realizar orações em silêncio nas i...",
-      "source": "Gospel Prime",
-      "url": "https://goodprime.co/crista-julgamento-orar-silencio-perto-clinica-aborto-140033/",
-      "category": "Notícias Cristãs",
-      "image_url": "https://goodprime.co/wp-content/uploads/bba85ae0-fd02-11f0-9200-e148478a5756-1000x563.jpg",
-      "date": "2026-12-01T00:13:23+00:00",
-      "publication_date_verified": true
-    },
-    {
-      "title": "Novo relatório revela o preço que os cristãos na Índia pagam por sua fé",
-      "summary": "Relatos incluem agressões graves, tentativas de incêndio e prisões de pastores após ataques Um relatório divulgado na sexta-feira, 27, pela campanha da sociedade civil Karwan-e-Mohabbat (Caravana do A...",
-      "source": "Folha Gospel",
-      "url": "https://folhagospel.com/novo-relatorio-revela-o-preco-que-os-cristaos-na-india-pagam-por-sua-fe/",
-      "category": "Notícias Cristãs",
-      "image_url": "https://folhagospel.com/wp-content/uploads/2026/04/image-20-e1776642417205.png",
-      "date": "2026-11-30T15:58:56+00:00",
-      "publication_date_verified": true
-    },
-    {
-      "title": "Pesquisa revela mudança no perfil religioso da América Latina nos próximos anos",
-      "summary": "Dados são de projeção do Pew Research Center. The post Pesquisa revela mudança no perfil religioso da América Latina nos próximos anos appeared first on Rádio 93FM-RJ.",
-      "source": "Radio 93 - Giro Cristão",
-      "url": "https://radio93.com.br/noticias/giro-cristao/pesquisa-revela-mudanca-no-perfil-religioso-da-america-latina-nos-proximos-anos/",
-      "category": "Notícias Cristãs",
-      "image_url": "",
-      "date": "2026-11-30T10:55:17+00:00",
-      "publication_date_verified": true
-    },
-    {
-      "title": "Igreja é atacada e demolida na Índia",
-      "summary": "Templo foi danificado em um dia e derrubado no outro. The post Igreja é atacada e demolida na Índia appeared first on Rádio 93FM-RJ.",
-      "source": "Radio 93 - Giro Cristão",
-      "url": "https://radio93.com.br/noticias/giro-cristao/igreja-e-atacada-e-demolida-na-india/",
-      "category": "Notícias Cristãs",
-      "image_url": "",
-      "date": "2026-11-30T10:52:08+00:00",
-      "publication_date_verified": true
-    },
-    {
-      "title": "Estudo projeta que 52% dos europeus se identificarão como cristãos até 2070",
-      "summary": "A população cristã da Europa deverá recuar em mais de um terço em números absolutos ao longo das próximas décadas, embora pouco mais da metade dos habitantes do continente (52%) ainda deva se identifi...",
-      "source": "Folha Gospel",
-      "url": "https://folhagospel.com/estudo-projeta-que-52-dos-europeus-se-identificarao-como-cristaos-ate-2070/",
-      "category": "Notícias Cristãs",
-      "image_url": "https://folhagospel.com/wp-content/uploads/2021/03/igreja-vazia-e1617202392576.jpg",
-      "date": "2026-11-29T13:51:42+00:00",
+      "date": "2026-12-03T11:02:09+00:00",
       "publication_date_verified": true
     }
   ]
