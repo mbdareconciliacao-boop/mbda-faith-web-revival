@@ -1,9 +1,10 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-04T18:43:00.057452+00:00",
-  "total_articles": 4,
+  "last_updated": "2026-12-05T18:38:44.256090+00:00",
+  "total_articles": 11,
   "sources": [
     "Folha Gospel",
+    "Google News - Arqueologia Bíblica",
     "Gospel Prime",
     "Radio 93 - Giro Cristão"
   ],
@@ -46,6 +47,76 @@
       "category": "Notícias Cristãs",
       "image_url": "",
       "date": "2026-12-04T10:37:48+00:00",
+      "publication_date_verified": true
+    },
+    {
+      "title": "Quase dois terços dos frequentadores de igrejas nos EUA falham em teste básico sobre a Bíblia, revela estudo",
+      "summary": "A maioria dos frequentadores de igrejas nos Estados Unidos apresenta lacunas significativas no conhecimento bíblico básico, segundo levantamento nacional divulgado em 3 de novembro pela Lifeway Resear...",
+      "source": "Folha Gospel",
+      "url": "https://folhagospel.com/quase-dois-tercos-dos-frequentadores-de-igrejas-nos-eua-falham-em-teste-basico-sobre-a-biblia-revela-estudo/",
+      "category": "Notícias Cristãs",
+      "image_url": "https://folhagospel.com/wp-content/uploads/2025/12/biblia-sagrada-2021-scaled-e16396584945581.jpg",
+      "date": "2026-12-03T20:21:11+00:00",
+      "publication_date_verified": true
+    },
+    {
+      "title": "Justiça do Reino Unido dá decisões opostas em casos de oração perto de clínicas de aborto",
+      "summary": "Na Inglaterra, Corte em Bournemouth anulou penas de Adam Smith-Connor. Na Irlanda do Norte, Corte de Apelação confirmou multa de £ 450 imposta ao pastor aposentado Clive Johnston Duas decisões judicia...",
+      "source": "Folha Gospel",
+      "url": "https://folhagospel.com/justica-do-reino-unido-da-decisoes-opostas-em-casos-de-oracao-perto-de-clinicas-de-aborto/",
+      "category": "Notícias Cristãs",
+      "image_url": "https://folhagospel.com/wp-content/uploads/2026/12/Adam-Smith-Connor-esq.-e-o-pastor-Clive-Johnston-dir.jpg",
+      "date": "2026-12-03T19:48:50+00:00",
+      "publication_date_verified": true
+    },
+    {
+      "title": "Tigelas ‘mágicas’ com inscrições de 1.000 anos são descobertas em Israel - Aventuras na História",
+      "summary": "Tigelas ‘mágicas’ com inscrições de 1.000 anos são descobertas em Israel - Aventuras na História",
+      "source": "Google News - Arqueologia Bíblica",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUGVqN2lWRmJpSVI2RlIxemlaRnpLM25QS0wwVXpyYkFSaFp3RHVrd2c4aU9oM3R2TzYzOUZHV1BjX1M5QUtfVnpkMnNMREE5RGNHUlB0S3hjY08yYm9QbnNfNmxxczY2TE43RVpYeVJfZEFkNTFwZll0Z2lLUXN6dXpBZ0JWUFZOR2xzdTRwZ0hXT0tvQnlYbW1qTnVTdUNUNGJvbGRDVi1YcS1YVUc5RjZSZ0tFV2hZMlFmb0VwUHRneG0tWlpNN291Y2E?oc=5",
+      "category": "Arqueologia e História",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "date": "2026-12-03T14:00:22+00:00",
+      "publication_date_verified": true
+    },
+    {
+      "title": "Josué 1:9 é o versículo mais lido em 2026 no Brasil; Romanos 12:2 lidera no mundo",
+      "summary": "Passagem também liderou o ranking da América Latina, enquanto Romanos 12:2 foi o versículo mais popular no mundo. Pesquisa da YouVersion aponta ainda que ansiedade foi o segundo assunto mais pesquisad...",
+      "source": "Folha Gospel",
+      "url": "https://folhagospel.com/josue-19-e-o-versiculo-mais-lido-em-2026-no-brasil-romanos-122-lidera-no-mundo/",
+      "category": "Notícias Cristãs",
+      "image_url": "https://folhagospel.com/wp-content/uploads/2023/12/YouVersion-Josue1-9Foto-MonagemFolhaGospel.jpg",
+      "date": "2026-12-03T13:23:47+00:00",
+      "publication_date_verified": true
+    },
+    {
+      "title": "CCJ do Senado aprova projeto que proíbe alterações no texto da Bíblia Sagrada",
+      "summary": "A Comissão de Constituição e Justiça (CCJ) do Senado Federal aprovou nesta quarta-feira (02) um projeto de lei que veda modificações, adaptações, supressões ou acréscimos em publicações apresentadas c...",
+      "source": "Folha Gospel",
+      "url": "https://folhagospel.com/ccj-do-senado-aprova-projeto-que-proibe-alteracoes-no-texto-da-biblia-sagrada/",
+      "category": "Notícias Cristãs",
+      "image_url": "https://folhagospel.com/wp-content/uploads/2026/12/deputado-Pastor-Sargento-Isidorio-cumprimenta-Davi-Alcolumbre.jpg",
+      "date": "2026-12-03T12:47:49+00:00",
+      "publication_date_verified": true
+    },
+    {
+      "title": "Diminui número de americanos que conhecem relato bíblico do Natal",
+      "summary": "Celebração da data continua popular. The post Diminui número de americanos que conhecem relato bíblico do Natal appeared first on Rádio 93FM-RJ.",
+      "source": "Radio 93 - Giro Cristão",
+      "url": "https://radio93.com.br/noticias/giro-cristao/diminui-numero-de-americanos-que-conhecem-relato-biblico-do-natal/",
+      "category": "Notícias Cristãs",
+      "image_url": "",
+      "date": "2026-12-03T11:16:13+00:00",
+      "publication_date_verified": true
+    },
+    {
+      "title": "Tribunal anula condenação de cristão por oração silenciosa na Inglaterra",
+      "summary": "Veterano do exército orou próximo a uma clínica de aborto. The post Tribunal anula condenação de cristão por oração silenciosa na Inglaterra appeared first on Rádio 93FM-RJ.",
+      "source": "Radio 93 - Giro Cristão",
+      "url": "https://radio93.com.br/noticias/giro-cristao/tribunal-anula-condenacao-de-cristao-por-oracao-silenciosa-na-inglaterra/",
+      "category": "Notícias Cristãs",
+      "image_url": "",
+      "date": "2026-12-03T11:02:09+00:00",
       "publication_date_verified": true
     }
   ]
