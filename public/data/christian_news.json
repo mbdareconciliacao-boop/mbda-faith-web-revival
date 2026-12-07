@@ -1,71 +1,70 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-06T18:32:19.358871+00:00",
+  "last_updated": "2026-12-07T23:34:58.498709+00:00",
   "total_articles": 6,
   "sources": [
     "Folha Gospel",
-    "Gospel Prime",
     "Radio 93 - Giro Cristão"
   ],
   "articles": [
     {
-      "title": "Quase um terço dos alemães apoia fusão entre as Igrejas Católica e Protestante, aponta pesquisa",
-      "summary": "Uma pesquisa realizada pelo instituto INSA-Consulere a pedido da agência de notícias protestante IDEA revelou que quase um terço (31%) dos alemães acredita que as Igrejas Protestante e Católica Romana...",
+      "title": "Nove integrantes de banda gospel morrem em grave acidente de trânsito",
+      "summary": "Nove integrantes da popular banda gospel tanzaniana Agape Gospel Band (Banda Gospel Ágape) morreram e outro ficou ferido em um acidente de trânsito na região de Kilimanjaro, no norte da Tanzânia, conf...",
       "source": "Folha Gospel",
-      "url": "https://folhagospel.com/quase-um-terco-dos-alemaes-apoia-fusao-entre-as-igrejas-catolica-e-protestante-aponta-pesquisa/",
+      "url": "https://folhagospel.com/nove-integrantes-de-banda-gospel-morrem-em-grave-acidente/",
       "category": "Notícias Cristãs",
-      "image_url": "https://folhagospel.com/wp-content/uploads/2020/06/Culto-em-igreja-na-Alemanha.webp",
-      "date": "2026-12-04T14:41:18+00:00",
+      "image_url": "https://folhagospel.com/wp-content/uploads/2026/12/Agape-Gospel-Band.jpg",
+      "date": "2026-12-07T14:49:15+00:00",
       "publication_date_verified": true
     },
     {
-      "title": "PGR insiste em tirar do STF inquéritos sobre Lulinha, mas Mendonça prorroga",
-      "summary": "O ministro André Mendonça, do Supremo Tribunal Federal (STF), estendeu por mais 60 dias o prazo de dois inquéritos da Polícia Federal (PF) que têm como alvo Fábio Luís Lula da Silva, o Lulinha, filho ...",
-      "source": "Gospel Prime",
-      "url": "https://goodprime.co/pgr-tirar-inqueritos-lulinha-mendonca-prorroga-140140/",
+      "title": "Ministério Público ajuíza ação contra escola de samba por associar evangélicos à ditadura",
+      "summary": "O Ministério Público do Estado do Rio de Janeiro (MPRJ) ajuizou uma ação civil pública contra o Grêmio Recreativo Escola de Samba Acadêmicos de Niterói por suposta prática de discriminação religiosa c...",
+      "source": "Folha Gospel",
+      "url": "https://folhagospel.com/ministerio-publico-ajuiza-acao-contra-escola-de-samba-por-associar-evangelicos-a-ditadura/",
       "category": "Notícias Cristãs",
-      "image_url": "https://goodprime.co/wp-content/uploads/andre-mendonca-lulinha-investigacoes-stf-1024x576-1.webp",
-      "date": "2026-12-04T13:38:40+00:00",
+      "image_url": "https://folhagospel.com/wp-content/uploads/2026/02/escoladesamba_familiaemconserva.jpg",
+      "date": "2026-12-07T11:56:30+00:00",
       "publication_date_verified": true
     },
     {
-      "title": "Detentos se unem para ajudar amigo deficiente a se batizar",
-      "summary": "Batismo aconteceu no pátio da unidade prisional. The post Detentos se unem para ajudar amigo deficiente a se batizar appeared first on Rádio 93FM-RJ.",
+      "title": "Ataques a comunidades cristãs causam mais de 70 mortes na Nigéria",
+      "summary": "Uma onda de ataques contra comunidades cristãs nos arredores de Jos, no estado de Plateau, na Nigéria, provocou mais de 70 mortes e destruiu mais de mil residências. Segundo relatos locais divulgados ...",
+      "source": "Folha Gospel",
+      "url": "https://folhagospel.com/ataques-a-comunidades-cristas-causam-mais-de-70-mortes-na-nigeria/",
+      "category": "Notícias Cristãs",
+      "image_url": "https://folhagospel.com/wp-content/uploads/2026/02/image-7.png",
+      "date": "2026-12-07T11:25:26+00:00",
+      "publication_date_verified": true
+    },
+    {
+      "title": "Ator de “The Chosen” fala em batalha espiritual em gravação de crucificação",
+      "summary": "“Tem sido bem brutal. Não vou dourar a pílula”. The post Ator de “The Chosen” fala em batalha espiritual em gravação de crucificação appeared first on Rádio 93FM-RJ.",
       "source": "Radio 93 - Giro Cristão",
-      "url": "https://radio93.com.br/noticias/giro-cristao/detentos-se-unem-para-ajudar-amigo-deficiente-a-se-batizar/",
+      "url": "https://radio93.com.br/noticias/giro-cristao/ator-de-the-chosen-fala-em-batalha-espiritual-em-gravacao-de-crucificacao/",
       "category": "Notícias Cristãs",
       "image_url": "",
-      "date": "2026-12-04T10:55:08+00:00",
+      "date": "2026-12-07T11:04:30+00:00",
       "publication_date_verified": true
     },
     {
-      "title": "Romanos 12:2 é versículo mais buscado do ano",
-      "summary": "Passagem ficou em segundo lugar nas buscas do Brasil. The post Romanos 12:2 é versículo mais buscado do ano appeared first on Rádio 93FM-RJ.",
+      "title": "Dois cristãos são decapitados em Moçambique",
+      "summary": "Ataque foi perpetrado por Estado Islâmico. The post Dois cristãos são decapitados em Moçambique appeared first on Rádio 93FM-RJ.",
       "source": "Radio 93 - Giro Cristão",
-      "url": "https://radio93.com.br/noticias/giro-cristao/romanos-122-e-versiculo-mais-buscado-do-ano/",
+      "url": "https://radio93.com.br/noticias/giro-cristao/dois-cristaos-sao-decapitados-em-mocambique/",
       "category": "Notícias Cristãs",
       "image_url": "",
-      "date": "2026-12-04T10:37:48+00:00",
+      "date": "2026-12-07T11:01:34+00:00",
       "publication_date_verified": true
     },
     {
-      "title": "Quase dois terços dos frequentadores de igrejas nos EUA falham em teste básico sobre a Bíblia, revela estudo",
-      "summary": "A maioria dos frequentadores de igrejas nos Estados Unidos apresenta lacunas significativas no conhecimento bíblico básico, segundo levantamento nacional divulgado em 3 de novembro pela Lifeway Resear...",
-      "source": "Folha Gospel",
-      "url": "https://folhagospel.com/quase-dois-tercos-dos-frequentadores-de-igrejas-nos-eua-falham-em-teste-basico-sobre-a-biblia-revela-estudo/",
+      "title": "Filhos de pastores são sequestrados na Nigéria",
+      "summary": "Militantes Fulani atacaram norte do país. The post Filhos de pastores são sequestrados na Nigéria appeared first on Rádio 93FM-RJ.",
+      "source": "Radio 93 - Giro Cristão",
+      "url": "https://radio93.com.br/noticias/giro-cristao/filhos-de-pastores-sao-sequestrados-na-nigeria/",
       "category": "Notícias Cristãs",
-      "image_url": "https://folhagospel.com/wp-content/uploads/2025/12/biblia-sagrada-2021-scaled-e16396584945581.jpg",
-      "date": "2026-12-03T20:21:11+00:00",
-      "publication_date_verified": true
-    },
-    {
-      "title": "Justiça do Reino Unido dá decisões opostas em casos de oração perto de clínicas de aborto",
-      "summary": "Na Inglaterra, Corte em Bournemouth anulou penas de Adam Smith-Connor. Na Irlanda do Norte, Corte de Apelação confirmou multa de £ 450 imposta ao pastor aposentado Clive Johnston Duas decisões judicia...",
-      "source": "Folha Gospel",
-      "url": "https://folhagospel.com/justica-do-reino-unido-da-decisoes-opostas-em-casos-de-oracao-perto-de-clinicas-de-aborto/",
-      "category": "Notícias Cristãs",
-      "image_url": "https://folhagospel.com/wp-content/uploads/2026/12/Adam-Smith-Connor-esq.-e-o-pastor-Clive-Johnston-dir.jpg",
-      "date": "2026-12-03T19:48:50+00:00",
+      "image_url": "",
+      "date": "2026-12-07T10:58:34+00:00",
       "publication_date_verified": true
     }
   ]

@@ -7,12 +7,12 @@
   "description": "Referências de notícias cristãs, com acesso à fonte original.",
   "items": [
     {
-      "id": "https://folhagospel.com/quase-um-terco-dos-alemaes-apoia-fusao-entre-as-igrejas-catolica-e-protestante-aponta-pesquisa/",
-      "url": "https://folhagospel.com/quase-um-terco-dos-alemaes-apoia-fusao-entre-as-igrejas-catolica-e-protestante-aponta-pesquisa/",
-      "title": "Quase um terço dos alemães apoia fusão entre as Igrejas Católica e Protestante, aponta pesquisa",
-      "content_text": "Uma pesquisa realizada pelo instituto INSA-Consulere a pedido da agência de notícias protestante IDEA revelou que quase um terço (31%) dos alemães acredita que as Igrejas Protestante e Católica Romana...",
-      "date_published": "2026-12-04T14:41:18.000Z",
-      "image": "https://folhagospel.com/wp-content/uploads/2020/06/Culto-em-igreja-na-Alemanha.webp",
+      "id": "https://folhagospel.com/nove-integrantes-de-banda-gospel-morrem-em-grave-acidente/",
+      "url": "https://folhagospel.com/nove-integrantes-de-banda-gospel-morrem-em-grave-acidente/",
+      "title": "Nove integrantes de banda gospel morrem em grave acidente de trânsito",
+      "content_text": "Nove integrantes da popular banda gospel tanzaniana Agape Gospel Band (Banda Gospel Ágape) morreram e outro ficou ferido em um acidente de trânsito na região de Kilimanjaro, no norte da Tanzânia, conf...",
+      "date_published": "2026-12-07T14:49:15.000Z",
+      "image": "https://folhagospel.com/wp-content/uploads/2026/12/Agape-Gospel-Band.jpg",
       "tags": [
         "Notícias Cristãs"
       ],
@@ -23,11 +23,43 @@
       ]
     },
     {
-      "id": "https://radio93.com.br/noticias/giro-cristao/detentos-se-unem-para-ajudar-amigo-deficiente-a-se-batizar/",
-      "url": "https://radio93.com.br/noticias/giro-cristao/detentos-se-unem-para-ajudar-amigo-deficiente-a-se-batizar/",
-      "title": "Detentos se unem para ajudar amigo deficiente a se batizar",
-      "content_text": "Batismo aconteceu no pátio da unidade prisional. The post Detentos se unem para ajudar amigo deficiente a se batizar appeared first on Rádio 93FM-RJ.",
-      "date_published": "2026-12-04T10:55:08.000Z",
+      "id": "https://folhagospel.com/ministerio-publico-ajuiza-acao-contra-escola-de-samba-por-associar-evangelicos-a-ditadura/",
+      "url": "https://folhagospel.com/ministerio-publico-ajuiza-acao-contra-escola-de-samba-por-associar-evangelicos-a-ditadura/",
+      "title": "Ministério Público ajuíza ação contra escola de samba por associar evangélicos à ditadura",
+      "content_text": "O Ministério Público do Estado do Rio de Janeiro (MPRJ) ajuizou uma ação civil pública contra o Grêmio Recreativo Escola de Samba Acadêmicos de Niterói por suposta prática de discriminação religiosa c...",
+      "date_published": "2026-12-07T11:56:30.000Z",
+      "image": "https://folhagospel.com/wp-content/uploads/2026/02/escoladesamba_familiaemconserva.jpg",
+      "tags": [
+        "Notícias Cristãs"
+      ],
+      "authors": [
+        {
+          "name": "Folha Gospel"
+        }
+      ]
+    },
+    {
+      "id": "https://folhagospel.com/ataques-a-comunidades-cristas-causam-mais-de-70-mortes-na-nigeria/",
+      "url": "https://folhagospel.com/ataques-a-comunidades-cristas-causam-mais-de-70-mortes-na-nigeria/",
+      "title": "Ataques a comunidades cristãs causam mais de 70 mortes na Nigéria",
+      "content_text": "Uma onda de ataques contra comunidades cristãs nos arredores de Jos, no estado de Plateau, na Nigéria, provocou mais de 70 mortes e destruiu mais de mil residências. Segundo relatos locais divulgados ...",
+      "date_published": "2026-12-07T11:25:26.000Z",
+      "image": "https://folhagospel.com/wp-content/uploads/2026/02/image-7.png",
+      "tags": [
+        "Notícias Cristãs"
+      ],
+      "authors": [
+        {
+          "name": "Folha Gospel"
+        }
+      ]
+    },
+    {
+      "id": "https://radio93.com.br/noticias/giro-cristao/ator-de-the-chosen-fala-em-batalha-espiritual-em-gravacao-de-crucificacao/",
+      "url": "https://radio93.com.br/noticias/giro-cristao/ator-de-the-chosen-fala-em-batalha-espiritual-em-gravacao-de-crucificacao/",
+      "title": "Ator de “The Chosen” fala em batalha espiritual em gravação de crucificação",
+      "content_text": "“Tem sido bem brutal. Não vou dourar a pílula”. The post Ator de “The Chosen” fala em batalha espiritual em gravação de crucificação appeared first on Rádio 93FM-RJ.",
+      "date_published": "2026-12-07T11:04:30.000Z",
       "tags": [
         "Notícias Cristãs"
       ],
@@ -38,11 +70,11 @@
       ]
     },
     {
-      "id": "https://radio93.com.br/noticias/giro-cristao/romanos-122-e-versiculo-mais-buscado-do-ano/",
-      "url": "https://radio93.com.br/noticias/giro-cristao/romanos-122-e-versiculo-mais-buscado-do-ano/",
-      "title": "Romanos 12:2 é versículo mais buscado do ano",
-      "content_text": "Passagem ficou em segundo lugar nas buscas do Brasil. The post Romanos 12:2 é versículo mais buscado do ano appeared first on Rádio 93FM-RJ.",
-      "date_published": "2026-12-04T10:37:48.000Z",
+      "id": "https://radio93.com.br/noticias/giro-cristao/dois-cristaos-sao-decapitados-em-mocambique/",
+      "url": "https://radio93.com.br/noticias/giro-cristao/dois-cristaos-sao-decapitados-em-mocambique/",
+      "title": "Dois cristãos são decapitados em Moçambique",
+      "content_text": "Ataque foi perpetrado por Estado Islâmico. The post Dois cristãos são decapitados em Moçambique appeared first on Rádio 93FM-RJ.",
+      "date_published": "2026-12-07T11:01:34.000Z",
       "tags": [
         "Notícias Cristãs"
       ],
@@ -53,34 +85,17 @@
       ]
     },
     {
-      "id": "https://folhagospel.com/quase-dois-tercos-dos-frequentadores-de-igrejas-nos-eua-falham-em-teste-basico-sobre-a-biblia-revela-estudo/",
-      "url": "https://folhagospel.com/quase-dois-tercos-dos-frequentadores-de-igrejas-nos-eua-falham-em-teste-basico-sobre-a-biblia-revela-estudo/",
-      "title": "Quase dois terços dos frequentadores de igrejas nos EUA falham em teste básico sobre a Bíblia, revela estudo",
-      "content_text": "A maioria dos frequentadores de igrejas nos Estados Unidos apresenta lacunas significativas no conhecimento bíblico básico, segundo levantamento nacional divulgado em 3 de novembro pela Lifeway Resear...",
-      "date_published": "2026-12-03T20:21:11.000Z",
-      "image": "https://folhagospel.com/wp-content/uploads/2025/12/biblia-sagrada-2021-scaled-e16396584945581.jpg",
+      "id": "https://radio93.com.br/noticias/giro-cristao/filhos-de-pastores-sao-sequestrados-na-nigeria/",
+      "url": "https://radio93.com.br/noticias/giro-cristao/filhos-de-pastores-sao-sequestrados-na-nigeria/",
+      "title": "Filhos de pastores são sequestrados na Nigéria",
+      "content_text": "Militantes Fulani atacaram norte do país. The post Filhos de pastores são sequestrados na Nigéria appeared first on Rádio 93FM-RJ.",
+      "date_published": "2026-12-07T10:58:34.000Z",
       "tags": [
         "Notícias Cristãs"
       ],
       "authors": [
         {
-          "name": "Folha Gospel"
-        }
-      ]
-    },
-    {
-      "id": "https://folhagospel.com/justica-do-reino-unido-da-decisoes-opostas-em-casos-de-oracao-perto-de-clinicas-de-aborto/",
-      "url": "https://folhagospel.com/justica-do-reino-unido-da-decisoes-opostas-em-casos-de-oracao-perto-de-clinicas-de-aborto/",
-      "title": "Justiça do Reino Unido dá decisões opostas em casos de oração perto de clínicas de aborto",
-      "content_text": "Na Inglaterra, Corte em Bournemouth anulou penas de Adam Smith-Connor. Na Irlanda do Norte, Corte de Apelação confirmou multa de £ 450 imposta ao pastor aposentado Clive Johnston Duas decisões judicia...",
-      "date_published": "2026-12-03T19:48:50.000Z",
-      "image": "https://folhagospel.com/wp-content/uploads/2026/12/Adam-Smith-Connor-esq.-e-o-pastor-Clive-Johnston-dir.jpg",
-      "tags": [
-        "Notícias Cristãs"
-      ],
-      "authors": [
-        {
-          "name": "Folha Gospel"
+          "name": "Radio 93 - Giro Cristão"
         }
       ]
     }
