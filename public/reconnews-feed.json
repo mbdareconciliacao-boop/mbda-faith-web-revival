@@ -7,6 +7,51 @@
   "description": "Referências de notícias cristãs, com acesso à fonte original.",
   "items": [
     {
+      "id": "https://radio93.com.br/noticias/giro-cristao/projecao-aponta-crescimento-expressivo-de-evangelicos-no-brasil/",
+      "url": "https://radio93.com.br/noticias/giro-cristao/projecao-aponta-crescimento-expressivo-de-evangelicos-no-brasil/",
+      "title": "Projeção aponta crescimento expressivo de evangélicos no Brasil",
+      "content_text": "Expectativa é de crescimento de 12,5 milhões de cristãos. The post Projeção aponta crescimento expressivo de evangélicos no Brasil appeared first on Rádio 93FM-RJ.",
+      "date_published": "2026-12-11T11:09:09.000Z",
+      "tags": [
+        "Notícias Cristãs"
+      ],
+      "authors": [
+        {
+          "name": "Radio 93 - Giro Cristão"
+        }
+      ]
+    },
+    {
+      "id": "https://radio93.com.br/noticias/giro-cristao/casal-cristao-e-impedido-de-adotar-por-causa-de-crencas-biblicas/",
+      "url": "https://radio93.com.br/noticias/giro-cristao/casal-cristao-e-impedido-de-adotar-por-causa-de-crencas-biblicas/",
+      "title": "Casal cristão é impedido de adotar por causa de crenças bíblicas",
+      "content_text": "Caso aconteceu na Inglaterra. The post Casal cristão é impedido de adotar por causa de crenças bíblicas appeared first on Rádio 93FM-RJ.",
+      "date_published": "2026-12-11T11:02:21.000Z",
+      "tags": [
+        "Notícias Cristãs"
+      ],
+      "authors": [
+        {
+          "name": "Radio 93 - Giro Cristão"
+        }
+      ]
+    },
+    {
+      "id": "https://radio93.com.br/noticias/giro-cristao/pesquisa-revela-que-fe-perdeu-espaco-nas-celebracoes-de-natal-dos-eua/",
+      "url": "https://radio93.com.br/noticias/giro-cristao/pesquisa-revela-que-fe-perdeu-espaco-nas-celebracoes-de-natal-dos-eua/",
+      "title": "Pesquisa revela que fé perdeu espaço nas celebrações de natal dos EUA",
+      "content_text": "Dados são do Pew Research Center. The post Pesquisa revela que fé perdeu espaço nas celebrações de natal dos EUA appeared first on Rádio 93FM-RJ.",
+      "date_published": "2026-12-11T10:57:50.000Z",
+      "tags": [
+        "Notícias Cristãs"
+      ],
+      "authors": [
+        {
+          "name": "Radio 93 - Giro Cristão"
+        }
+      ]
+    },
+    {
       "id": "https://folhagospel.com/nove-pessoas-sao-presas-por-esquema-que-desviou-mais-de-r-148-milhao-em-doacoes-para-igrejas/",
       "url": "https://folhagospel.com/nove-pessoas-sao-presas-por-esquema-que-desviou-mais-de-r-148-milhao-em-doacoes-para-igrejas/",
       "title": "Nove pessoas são presas por esquema que desviou mais de R$ 1,48 milhão em doações para igrejas",
@@ -143,53 +188,6 @@
       "authors": [
         {
           "name": "Radio 93 - Giro Cristão"
-        }
-      ]
-    },
-    {
-      "id": "https://radio93.com.br/noticias/giro-cristao/ataque-de-drone-atinge-organizacao-crista-humanitaria-no-sudao/",
-      "url": "https://radio93.com.br/noticias/giro-cristao/ataque-de-drone-atinge-organizacao-crista-humanitaria-no-sudao/",
-      "title": "Ataque de drone atinge organização cristã humanitária no Sudão",
-      "content_text": "Missionários da Visão Mundial não foram atingidos. The post Ataque de drone atinge organização cristã humanitária no Sudão appeared first on Rádio 93FM-RJ.",
-      "date_published": "2026-12-09T10:55:26.000Z",
-      "tags": [
-        "Notícias Cristãs"
-      ],
-      "authors": [
-        {
-          "name": "Radio 93 - Giro Cristão"
-        }
-      ]
-    },
-    {
-      "id": "https://folhagospel.com/criticas-filme-hexed-disney-bruxaria/",
-      "url": "https://folhagospel.com/criticas-filme-hexed-disney-bruxaria/",
-      "title": "Novo filme de animação da Disney enfrenta críticas por retratar bruxaria para crianças",
-      "content_text": "O novo filme Hexed da Disney gera polêmica entre grupos cristãos por normalizar o ocultismo para crianças. Entenda os riscos e as críticas à produção atual. The post Novo filme de animação da Disney e...",
-      "date_published": "2026-12-08T14:58:31.000Z",
-      "image": "https://folhagospel.com/wp-content/uploads/2026/12/criticas-filme-hexed-disney-bruxaria.webp",
-      "tags": [
-        "Notícias Cristãs"
-      ],
-      "authors": [
-        {
-          "name": "Folha Gospel"
-        }
-      ]
-    },
-    {
-      "id": "https://folhagospel.com/jovens-terceira-cultura-futuro-igreja-ocidente/",
-      "url": "https://folhagospel.com/jovens-terceira-cultura-futuro-igreja-ocidente/",
-      "title": "Missiólogo aponta filhos de imigrantes como futuro da Igreja nos EUA e Europa",
-      "content_text": "Missiólogo Lierte Soares aponta que filhos de imigrantes no Ocidente são a esperança da igreja, destacando o conceito de Missio Migração como propósito divino. The post Missiólogo aponta filhos de imi...",
-      "date_published": "2026-12-08T13:49:06.000Z",
-      "image": "https://folhagospel.com/wp-content/uploads/2026/12/jovens-terceira-cultura-futuro-igreja-ocidente-1.webp",
-      "tags": [
-        "Notícias Cristãs"
-      ],
-      "authors": [
-        {
-          "name": "Folha Gospel"
         }
       ]
     }
