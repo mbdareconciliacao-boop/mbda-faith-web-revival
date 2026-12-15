@@ -1,11 +1,43 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-14T01:34:39.795926+00:00",
-  "total_articles": 1,
+  "last_updated": "2026-12-15T07:19:34.936083+00:00",
+  "total_articles": 8,
   "sources": [
-    "Folha Gospel"
+    "Folha Gospel",
+    "Google News - Arqueologia Bíblica",
+    "Radio 93 - Giro Cristão"
   ],
   "articles": [
+    {
+      "title": "Jovens cristãos evangelizam estudantes de medicina em Valença",
+      "summary": "Ação aconteceu durante competição esportiva. The post Jovens cristãos evangelizam estudantes de medicina em Valença appeared first on Rádio 93FM-RJ.",
+      "source": "Radio 93 - Giro Cristão",
+      "url": "https://radio93.com.br/noticias/giro-cristao/jovens-cristaos-evangelizam-estudantes-de-medicina-em-valenca/",
+      "category": "Notícias Cristãs",
+      "image_url": "",
+      "date": "2026-12-14T11:00:01+00:00",
+      "publication_date_verified": true
+    },
+    {
+      "title": "OEA aprova resolução que protege direito dos cristãos celebrarem o Natal",
+      "summary": "Proposta foi sugerida pelos Estados Unidos e Panamá. The post OEA aprova resolução que protege direito dos cristãos celebrarem o Natal appeared first on Rádio 93FM-RJ.",
+      "source": "Radio 93 - Giro Cristão",
+      "url": "https://radio93.com.br/noticias/giro-cristao/oea-aprova-resolucao-que-protege-direito-dos-cristaos-celebrarem-o-natal/",
+      "category": "Notícias Cristãs",
+      "image_url": "",
+      "date": "2026-12-14T10:56:56+00:00",
+      "publication_date_verified": true
+    },
+    {
+      "title": "Presas participam de preparação da Bíblia em São Paulo",
+      "summary": "Trabalho vai abonar um dia de pena para três trabalhados. The post Presas participam de preparação da Bíblia em São Paulo appeared first on Rádio 93FM-RJ.",
+      "source": "Radio 93 - Giro Cristão",
+      "url": "https://radio93.com.br/noticias/giro-cristao/presas-participam-de-preparacao-da-biblia-em-sao-paulo/",
+      "category": "Notícias Cristãs",
+      "image_url": "",
+      "date": "2026-12-14T10:53:13+00:00",
+      "publication_date_verified": true
+    },
     {
       "title": "Como a perseguição mortal está impulsionando a ascensão do cristianismo na África",
       "summary": "Dos 4.849 cristãos mortos pela fé no mundo, 3.490 estavam na Nigéria, aponta Lista Mundial 2026 No dia de Natal de 2025, o presidente Donald Trump anunciou que as forças armadas dos Estados Unidos lan...",
@@ -14,6 +46,46 @@
       "category": "Notícias Cristãs",
       "image_url": "https://folhagospel.com/wp-content/uploads/2026/12/Cristaos-durante-culto-em-igreja-na-Africa.jpg",
       "date": "2026-12-13T23:02:56+00:00",
+      "publication_date_verified": true
+    },
+    {
+      "title": "Dia da Bíblia: a influência histórica e cultural do livro sagrado",
+      "summary": "Celebrado hoje, 13 de dezembro de 2026 — segundo domingo de dezembro —, o Dia da Bíblia destaca a relevância histórica, espiritual e cultural das Escrituras Sagradas. A data ressalta o acesso às Escri...",
+      "source": "Folha Gospel",
+      "url": "https://folhagospel.com/dia-da-biblia-a-influencia-historica-e-cultural-do-livro-sagrado-2/",
+      "category": "Notícias Cristãs",
+      "image_url": "https://folhagospel.com/wp-content/uploads/2025/12/biblia-sagrada-2021-scaled-e16396584945581.jpg",
+      "date": "2026-12-13T11:00:00+00:00",
+      "publication_date_verified": true
+    },
+    {
+      "title": "Mergulhadores descobrem partes de antiga cidade da Idade do Bronze sob o mar em Israel - Aventuras na História",
+      "summary": "Mergulhadores descobrem partes de antiga cidade da Idade do Bronze sob o mar em Israel - Aventuras na História",
+      "source": "Google News - Arqueologia Bíblica",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdzBHTjI3cTFndXR4VFlXUG53QVotcndScGtjX2ota25xbEtsSmpraVBKLU1HajUtQ1JiZGx5YjZpMHkxV04xTmhINGcxejRYY2x6NV9SQks1UWJGLXVjeDZBRHBTcTRJd3BrVlB6c1VRU3dmMDBXVjRPSl9CNlFKa3JWU1BuY3dTd0F3MXJxYnhNdXR1TjlFZFZzVUxNRDY5QmxtWUZSaWVLQ3VKX0JFY2Rka29NNlNQcnFzSzMyeWVzOXpVS2NRYURPMC1Sb3FYN21Udy1Rdm1teWdNUTYxdTZ3?oc=5",
+      "category": "Arqueologia e História",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "date": "2026-12-12T20:30:10+00:00",
+      "publication_date_verified": true
+    },
+    {
+      "title": "Igreja pentecostal se desculpa após distribuir folhetos para crianças dizendo que “Papai Noel não existe”",
+      "summary": "Uma igreja pentecostal nos Estados Unidos pediu desculpas por folhetos distribuídos durante um desfile de Natal que perguntavam ao público se amavam mais a Jesus ou a Papai Noel e traziam a frase “Pap...",
+      "source": "Folha Gospel",
+      "url": "https://folhagospel.com/igreja-pentecostal-se-desculpa-apos-distribuir-folhetos-para-criancas-dizendo-que-papai-noel-nao-existe/",
+      "category": "Notícias Cristãs",
+      "image_url": "https://folhagospel.com/wp-content/uploads/2026/12/boneco-papai-noel.png",
+      "date": "2026-12-12T17:20:00+00:00",
+      "publication_date_verified": true
+    },
+    {
+      "title": "Sudão condena quatro pastores por “invadir” a própria igreja",
+      "summary": "Processo começou em 2017, quando líderes recusaram entregar controle da sede a comitê do governo Um tribunal do Sudão condenou quatro pastores e um funcionário da Igreja de Cristo do Sudão por invasão...",
+      "source": "Folha Gospel",
+      "url": "https://folhagospel.com/sudao-condena-quatro-pastores-por-invadir-a-propria-igreja/",
+      "category": "Notícias Cristãs",
+      "image_url": "https://folhagospel.com/wp-content/uploads/2026/02/5f1181bf04295_Sudan11.png",
+      "date": "2026-12-12T12:16:00+00:00",
       "publication_date_verified": true
     }
   ]
