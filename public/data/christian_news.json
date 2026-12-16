@@ -1,13 +1,72 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-15T07:19:34.936083+00:00",
-  "total_articles": 8,
+  "last_updated": "2026-12-16T04:41:26.243740+00:00",
+  "total_articles": 11,
   "sources": [
     "Folha Gospel",
-    "Google News - Arqueologia Bíblica",
     "Radio 93 - Giro Cristão"
   ],
   "articles": [
+    {
+      "title": "Mais de um milhão de assinaturas pedem à ONU que proteja os cristãos da África",
+      "summary": "Lista Mundial da Perseguição 2026 registra 4.849 cristãos mortos pela fé entre 2024 e 2025 A Portas Abertas e a Aliança Evangélica Mundial entregaram, na quarta-feira, 9, na sede da Organização das Na...",
+      "source": "Folha Gospel",
+      "url": "https://folhagospel.com/mais-de-um-milhao-de-assinaturas-pedem-a-onu-que-proteja-os-cristaos-da-africa/",
+      "category": "Notícias Cristãs",
+      "image_url": "https://folhagospel.com/wp-content/uploads/2026/11/Lupa-sobre-o-mapa-da-Africa.jpg",
+      "date": "2026-12-15T13:23:56+00:00",
+      "publication_date_verified": true
+    },
+    {
+      "title": "Pastor Paul Washer anuncia pausa em seu ministério para cuidar da saúde",
+      "summary": "Fundador da HeartCry Missionary Society pausa atividades ministeriais para priorizar recuperação física e descanso após anos de liderança O pastor Paul Washer, conhecido pelo seu trabalho à frente da ...",
+      "source": "Folha Gospel",
+      "url": "https://folhagospel.com/pastor-paul-washer-anuncia-pausa-em-seu-ministerio-para-cuidar-da-saude/",
+      "category": "Notícias Cristãs",
+      "image_url": "https://folhagospel.com/wp-content/uploads/2025/03/40428-untitled-design_source_file1.webp",
+      "date": "2026-12-15T13:07:07+00:00",
+      "publication_date_verified": true
+    },
+    {
+      "title": "China condena pastor a mais de 6 anos de prisão por acusação ligada a Bíblias em áudio",
+      "summary": "Pastor Huang Yizi, de 52 anos, lidera a Fengwo Church em Wenzhou e foi sentenciado em 8 de dezembro Um tribunal na China condenou o pastor protestante Huang Yizi a seis anos e meio de prisão sob a acu...",
+      "source": "Folha Gospel",
+      "url": "https://folhagospel.com/china-condena-pastor-a-mais-de-6-anos-de-prisao-por-acusacao-ligada-a-biblias-em-audio/",
+      "category": "Notícias Cristãs",
+      "image_url": "https://folhagospel.com/wp-content/uploads/2026/06/image-34.png",
+      "date": "2026-12-15T12:48:10+00:00",
+      "publication_date_verified": true
+    },
+    {
+      "title": "Torcida na Polônia exibe mosaico com imagem de Jesus na arquibancada",
+      "summary": "Legia Varsóvia celebrou verdadeiro sentido do natal. The post Torcida na Polônia exibe mosaico com imagem de Jesus na arquibancada appeared first on Rádio 93FM-RJ.",
+      "source": "Radio 93 - Giro Cristão",
+      "url": "https://radio93.com.br/noticias/giro-cristao/torcida-na-polonia-exibe-mosaico-com-imagem-de-jesus-na-arquibancada/",
+      "category": "Notícias Cristãs",
+      "image_url": "",
+      "date": "2026-12-15T11:22:35+00:00",
+      "publication_date_verified": true
+    },
+    {
+      "title": "Cristã é demitida após se recusar a tirar versículo de assinatura de e-mail",
+      "summary": "Dias antes ela tinha recebido prêmio de Supervisora do Ano. The post Cristã é demitida após se recusar a tirar versículo de assinatura de e-mail appeared first on Rádio 93FM-RJ.",
+      "source": "Radio 93 - Giro Cristão",
+      "url": "https://radio93.com.br/noticias/giro-cristao/crista-e-demitida-apos-se-recusar-a-tirar-versiculo-de-assinatura-de-e-mail/",
+      "category": "Notícias Cristãs",
+      "image_url": "",
+      "date": "2026-12-15T11:17:14+00:00",
+      "publication_date_verified": true
+    },
+    {
+      "title": "Pesquisa aponta que fé promove qualidade de vida na velhice",
+      "summary": "Estudo foi realizado na Itália. The post Pesquisa aponta que fé promove qualidade de vida na velhice appeared first on Rádio 93FM-RJ.",
+      "source": "Radio 93 - Giro Cristão",
+      "url": "https://radio93.com.br/noticias/giro-cristao/pesquisa-aponta-que-fe-promove-qualidade-de-vida-na-velhice/",
+      "category": "Notícias Cristãs",
+      "image_url": "",
+      "date": "2026-12-15T11:10:00+00:00",
+      "publication_date_verified": true
+    },
     {
       "title": "Jovens cristãos evangelizam estudantes de medicina em Valença",
       "summary": "Ação aconteceu durante competição esportiva. The post Jovens cristãos evangelizam estudantes de medicina em Valença appeared first on Rádio 93FM-RJ.",
@@ -56,36 +115,6 @@
       "category": "Notícias Cristãs",
       "image_url": "https://folhagospel.com/wp-content/uploads/2025/12/biblia-sagrada-2021-scaled-e16396584945581.jpg",
       "date": "2026-12-13T11:00:00+00:00",
-      "publication_date_verified": true
-    },
-    {
-      "title": "Mergulhadores descobrem partes de antiga cidade da Idade do Bronze sob o mar em Israel - Aventuras na História",
-      "summary": "Mergulhadores descobrem partes de antiga cidade da Idade do Bronze sob o mar em Israel - Aventuras na História",
-      "source": "Google News - Arqueologia Bíblica",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdzBHTjI3cTFndXR4VFlXUG53QVotcndScGtjX2ota25xbEtsSmpraVBKLU1HajUtQ1JiZGx5YjZpMHkxV04xTmhINGcxejRYY2x6NV9SQks1UWJGLXVjeDZBRHBTcTRJd3BrVlB6c1VRU3dmMDBXVjRPSl9CNlFKa3JWU1BuY3dTd0F3MXJxYnhNdXR1TjlFZFZzVUxNRDY5QmxtWUZSaWVLQ3VKX0JFY2Rka29NNlNQcnFzSzMyeWVzOXpVS2NRYURPMC1Sb3FYN21Udy1Rdm1teWdNUTYxdTZ3?oc=5",
-      "category": "Arqueologia e História",
-      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "date": "2026-12-12T20:30:10+00:00",
-      "publication_date_verified": true
-    },
-    {
-      "title": "Igreja pentecostal se desculpa após distribuir folhetos para crianças dizendo que “Papai Noel não existe”",
-      "summary": "Uma igreja pentecostal nos Estados Unidos pediu desculpas por folhetos distribuídos durante um desfile de Natal que perguntavam ao público se amavam mais a Jesus ou a Papai Noel e traziam a frase “Pap...",
-      "source": "Folha Gospel",
-      "url": "https://folhagospel.com/igreja-pentecostal-se-desculpa-apos-distribuir-folhetos-para-criancas-dizendo-que-papai-noel-nao-existe/",
-      "category": "Notícias Cristãs",
-      "image_url": "https://folhagospel.com/wp-content/uploads/2026/12/boneco-papai-noel.png",
-      "date": "2026-12-12T17:20:00+00:00",
-      "publication_date_verified": true
-    },
-    {
-      "title": "Sudão condena quatro pastores por “invadir” a própria igreja",
-      "summary": "Processo começou em 2017, quando líderes recusaram entregar controle da sede a comitê do governo Um tribunal do Sudão condenou quatro pastores e um funcionário da Igreja de Cristo do Sudão por invasão...",
-      "source": "Folha Gospel",
-      "url": "https://folhagospel.com/sudao-condena-quatro-pastores-por-invadir-a-propria-igreja/",
-      "category": "Notícias Cristãs",
-      "image_url": "https://folhagospel.com/wp-content/uploads/2026/02/5f1181bf04295_Sudan11.png",
-      "date": "2026-12-12T12:16:00+00:00",
       "publication_date_verified": true
     }
   ]
