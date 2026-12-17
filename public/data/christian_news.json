@@ -1,50 +1,39 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-16T19:48:56.354975+00:00",
-  "total_articles": 4,
+  "last_updated": "2026-12-17T16:16:22.385152+00:00",
+  "total_articles": 3,
   "sources": [
-    "Google News - Arqueologia Bíblica",
     "Radio 93 - Giro Cristão"
   ],
   "articles": [
     {
-      "title": "Governo veta projeto de lei que proíbe alterações nos textos da Bíblia",
-      "summary": "Proposta havia sido aprovada pelo Congresso no início de novembro. The post Governo veta projeto de lei que proíbe alterações nos textos da Bíblia appeared first on Rádio 93FM-RJ.",
+      "title": "Visual de Aslam em filme da Netflix provoca críticas",
+      "summary": "Divulgação do trailer de Crônicas de Nárnia provocou manifestações na internet. The post Visual de Aslam em filme da Netflix provoca críticas appeared first on Rádio 93FM-RJ.",
       "source": "Radio 93 - Giro Cristão",
-      "url": "https://radio93.com.br/noticias/giro-cristao/governo-veta-projeto-de-lei-que-proibe-alteracoes-nos-textos-da-biblia/",
+      "url": "https://radio93.com.br/noticias/giro-cristao/visual-de-aslam-em-filme-da-netflix-provoca-criticas/",
       "category": "Notícias Cristãs",
       "image_url": "",
-      "date": "2026-12-16T14:17:23+00:00",
+      "date": "2026-12-17T11:06:33+00:00",
       "publication_date_verified": true
     },
     {
-      "title": "Arqueologia bíblica: as 7 principais descobertas de 2026 - Gazeta do Povo",
-      "summary": "Arqueologia bíblica: as 7 principais descobertas de 2026 - Gazeta do Povo",
-      "source": "Google News - Arqueologia Bíblica",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPR3hVc0phTGw0bHhhOHVMZEU5c1A3OUhsLTgyY0tNZm5JOG9ZNGpfeFh0MGZHbVoxWTJUZU5jZHRpWk1rbUczYkFZQXhpTmdRbDVXSUo3cms4dHdoa0FlUUZEUmFoYWZjbGxRaEY5SmVzbVM2UVhxaXlibkpwZF90NWtmVmdfbDl3LXQw?oc=5",
-      "category": "Arqueologia e História",
-      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "date": "2026-12-16T13:39:00+00:00",
+      "title": "Jovens cristãos saem para cantar músicas natalinas e são perseguidos em Mianmar",
+      "summary": "Vem sem identificação seguiu grupo pelas ruas de Yangon. The post Jovens cristãos saem para cantar músicas natalinas e são perseguidos em Mianmar appeared first on Rádio 93FM-RJ.",
+      "source": "Radio 93 - Giro Cristão",
+      "url": "https://radio93.com.br/noticias/giro-cristao/jovens-cristaos-saem-para-cantar-musicas-natalinas-e-sao-perseguidos-em-mianmar/",
+      "category": "Notícias Cristãs",
+      "image_url": "",
+      "date": "2026-12-17T11:01:31+00:00",
       "publication_date_verified": true
     },
     {
-      "title": "Estreia hoje “Os Crentes” na Netflix",
-      "summary": "Especial de comédia brasileiro cristão é inspirada em \"Friends\". The post Estreia hoje “Os Crentes” na Netflix appeared first on Rádio 93FM-RJ.",
+      "title": "Museu da Bíblia inaugura primeira galeria de arte",
+      "summary": "Mostra fala da anunciação do nascimento de Cristo. The post Museu da Bíblia inaugura primeira galeria de arte appeared first on Rádio 93FM-RJ.",
       "source": "Radio 93 - Giro Cristão",
-      "url": "https://radio93.com.br/noticias/giro-cristao/estreia-hoje-os-crentes-na-netflix/",
+      "url": "https://radio93.com.br/noticias/giro-cristao/museu-da-biblia-inaugura-primeira-galeria-de-arte/",
       "category": "Notícias Cristãs",
       "image_url": "",
-      "date": "2026-12-16T10:49:17+00:00",
-      "publication_date_verified": true
-    },
-    {
-      "title": "Capitólio de Connecticut autoriza primeiro presépio natalino",
-      "summary": "Entidade de defesa da família conseguiu reverter decisão contrária. The post Capitólio de Connecticut autoriza primeiro presépio natalino appeared first on Rádio 93FM-RJ.",
-      "source": "Radio 93 - Giro Cristão",
-      "url": "https://radio93.com.br/noticias/giro-cristao/capitolio-de-connecticut-autoriza-primeiro-presepio-natalino/",
-      "category": "Notícias Cristãs",
-      "image_url": "",
-      "date": "2026-12-16T10:45:47+00:00",
+      "date": "2026-12-17T10:56:25+00:00",
       "publication_date_verified": true
     }
   ]
