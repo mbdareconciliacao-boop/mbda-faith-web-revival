@@ -1,181 +1,19 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-19T15:22:46.262813+00:00",
-  "total_articles": 17,
+  "last_updated": "2026-12-20T15:34:48.522296+00:00",
+  "total_articles": 1,
   "sources": [
-    "Folha Gospel",
-    "Gospel Prime",
-    "Radio 93 - Giro Cristão"
+    "Folha Gospel"
   ],
   "articles": [
     {
-      "title": "Instituto é acusado de “apagar Cristo” de pesquisa sobre o Natal no Reino Unido",
-      "summary": "O instituto de pesquisas YouGov respondeu às acusações de ter “apagado” o cristianismo de um levantamento sobre o que as pessoas planejam fazer no Natal deste ano na Grã-Bretanha. A pesquisa ouviu 4.3...",
+      "title": "Onda de ataques força fechamento de igrejas e expõe ameaças contra cristãos na Europa",
+      "summary": "Igrejas na Itália, França e Alemanha precisaram fechar as portas após vandalismo e incêndios Uma sequência de ataques contra templos levou diversas igrejas na Europa a suspender temporariamente suas a...",
       "source": "Folha Gospel",
-      "url": "https://folhagospel.com/instituto-e-acusado-de-apagar-cristo-de-pesquisa-sobre-o-natal-no-reino-unido/",
+      "url": "https://folhagospel.com/onda-de-ataques-forca-fechamento-de-igrejas-e-expoe-ameacas-contra-cristaos-na-europa/",
       "category": "Notícias Cristãs",
-      "image_url": "https://folhagospel.com/wp-content/uploads/2026/12/grafico-de-pesquisa.jpg",
-      "date": "2026-12-18T23:28:41+00:00",
-      "publication_date_verified": true
-    },
-    {
-      "title": "Pastor Alexandre Marinho é preso acusado de envolvimento em rede de exploração sexual",
-      "summary": "O pastor Alexandre de Oliveira Marinho, de 43 anos, foi preso na manhã de quarta-feira, 16, em Macaé, no Norte Fluminense, durante a segunda fase da Operação Terra do Nunca. A ação foi coordenada por ...",
-      "source": "Folha Gospel",
-      "url": "https://folhagospel.com/pastor-alexandre-marinho-e-preso-acusado-de-envolvimento-em-rede-de-exploracao-sexual/",
-      "category": "Notícias Cristãs",
-      "image_url": "https://folhagospel.com/wp-content/uploads/2026/12/pastor-alexandre-marinho-preso.jpg",
-      "date": "2026-12-18T23:04:09+00:00",
-      "publication_date_verified": true
-    },
-    {
-      "title": "Justiça absolve cristão acusado de blasfêmia no Paquistão",
-      "summary": "Justiça paquistanesa absolve cristão após quatro anos de prisão por acusação falsa de blasfêmia. Entenda o caso marcado por extorsão e inconsistências técnicas. The post Justiça absolve cristão acusad...",
-      "source": "Folha Gospel",
-      "url": "https://folhagospel.com/justica-paquistanesa-absolve-cristao-acusado-blasfemia/",
-      "category": "Notícias Cristãs",
-      "image_url": "https://folhagospel.com/wp-content/uploads/2026/12/justica-paquistanesa-absolve-cristao-acusado-blasfemia.webp",
-      "date": "2026-12-18T22:13:24+00:00",
-      "publication_date_verified": true
-    },
-    {
-      "title": "Igreja supera meta e embala 1,3 milhão de refeições para crianças desnutridas",
-      "summary": "Na sexta-feira (11) e no sábado (12), a Liquid Church, de New Jersey, nos Estados Unidos, embalou cerca de 1,3 milhão de refeições destinadas a crianças com desnutrição crônica, superando a meta de 1 ...",
-      "source": "Gospel Prime",
-      "url": "https://gospelprime.com.br/igreja-meta-embala-13-milhao-refeicoes-criancas-141283/",
-      "category": "Notícias Cristãs",
-      "image_url": "https://gospelprime.com.br/wp-content/uploads/doacao-alimentos-cesta-basica_divulgacao2-CNBB.jpg.jpg",
-      "date": "2026-12-18T17:57:43+00:00",
-      "publication_date_verified": true
-    },
-    {
-      "title": "Mais de 300 presos se convertem em ação evangelística em presídios",
-      "summary": "Em eventos promovidos em duas penitenciárias do estado de Oklahoma, nos Estados Unidos, mais de 300 presos decidiram entregar a vida a Cristo. A ação, organizada pelo Victory Prison Ministry, também r...",
-      "source": "Gospel Prime",
-      "url": "https://gospelprime.com.br/300-presos-convertem-acao-evangelistica-presidios-141279/",
-      "category": "Notícias Cristãs",
-      "image_url": "https://gospelprime.com.br/wp-content/uploads/mais-de-300-detentos-declaram-conversao-religiosa-em-presidios-dos-eua.webp",
-      "date": "2026-12-18T17:42:37+00:00",
-      "publication_date_verified": true
-    },
-    {
-      "title": "A criatura de Gerwig não é Aslan: um burro em pele de leão",
-      "summary": "Poucas lembranças de infância me são tão queridas quanto as noites à mesa de jantar com meus irmãos, ouvindo meus pais lerem para nós As Crônicas de Nárnia. Com os anos, passamos dos livros aos filmes...",
-      "source": "Gospel Prime",
-      "url": "https://gospelprime.com.br/criatura-gerwig-nao-aslan-burro-pele-leao-141274/",
-      "category": "Notícias Cristãs",
-      "image_url": "https://gospelprime.com.br/wp-content/uploads/1797356772750-0ktjop.webp",
-      "date": "2026-12-18T17:32:25+00:00",
-      "publication_date_verified": true
-    },
-    {
-      "title": "Tribunal do Paquistão absolve cristão acusado de blasfêmia após três anos de prisão",
-      "summary": "Na quinta-feira (17), um tribunal de Islamabad absolveu o cristão Ishtiaq Saleem, de 34 anos, acusado de blasfêmia no Paquistão. Segundo o Morning Star News, Saleem, que trabalha com saneamento e é pa...",
-      "source": "Gospel Prime",
-      "url": "https://gospelprime.com.br/tribunal-paquistao-absolve-cristao-acusado-blasfemia-141270/",
-      "category": "Notícias Cristãs",
-      "image_url": "https://gospelprime.com.br/wp-content/uploads/pk-ishtiaq-saleem-msn-lg.webp",
-      "date": "2026-12-18T17:17:05+00:00",
-      "publication_date_verified": true
-    },
-    {
-      "title": "Ateu que decidiu viver 30 dias como se Deus existisse declara: “Essa coisa é real”",
-      "summary": "Viralizou nas redes sociais o depoimento de Brian Guan, um ateu e influenciador digital de Nova York, nos Estados Unidos, que se propôs a viver 30 dias como se Deus existisse. O que era um experimento...",
-      "source": "Gospel Prime",
-      "url": "https://gospelprime.com.br/ateu-30-dias-como-deus-existisse-declara-e-real-141266/",
-      "category": "Notícias Cristãs",
-      "image_url": "https://gospelprime.com.br/wp-content/uploads/principal_influencer-brian-guan_converted.webp",
-      "date": "2026-12-18T16:51:16+00:00",
-      "publication_date_verified": true
-    },
-    {
-      "title": "Filme cristão bate “Jogos Vorazes” nos EUA",
-      "summary": "Longa com Jim Caviezel fala das circunstâncias do nascimento de Jesus. The post Filme cristão bate “Jogos Vorazes” nos EUA appeared first on Rádio 93FM-RJ.",
-      "source": "Radio 93 - Giro Cristão",
-      "url": "https://radio93.com.br/noticias/giro-cristao/filme-cristao-bate-jogos-vorazes-nos-eua/",
-      "category": "Notícias Cristãs",
-      "image_url": "",
-      "date": "2026-12-18T10:44:40+00:00",
-      "publication_date_verified": true
-    },
-    {
-      "title": "Pesquisa revela como os “sem religião” enxergam Cristianismo",
-      "summary": "Grupo não forma bloco único. The post Pesquisa revela como os “sem religião” enxergam Cristianismo appeared first on Rádio 93FM-RJ.",
-      "source": "Radio 93 - Giro Cristão",
-      "url": "https://radio93.com.br/noticias/giro-cristao/pesquisa-revela-como-os-sem-religiao-enxergam-cristianismo/",
-      "category": "Notícias Cristãs",
-      "image_url": "",
-      "date": "2026-12-18T10:40:37+00:00",
-      "publication_date_verified": true
-    },
-    {
-      "title": "Cristão é absolvido de acusação de blasfêmia no Paquistão",
-      "summary": "Homem estava preso desde novembro de 2022. The post Cristão é absolvido de acusação de blasfêmia no Paquistão appeared first on Rádio 93FM-RJ.",
-      "source": "Radio 93 - Giro Cristão",
-      "url": "https://radio93.com.br/noticias/giro-cristao/cristao-e-absolvido-de-acusacao-de-blasfemia-no-paquistao/",
-      "category": "Notícias Cristãs",
-      "image_url": "",
-      "date": "2026-12-18T10:35:24+00:00",
-      "publication_date_verified": true
-    },
-    {
-      "title": "Rússia suspende ataques na Ucrânia durante Natal protestante e ortodoxo",
-      "summary": "Rússia anuncia pausa nos combates na Ucrânia durante o Natal e Ano Novo. Confira os períodos de cessar-fogo e as reações internacionais sobre a medida militar. The post Rússia suspende ataques na Ucrâ...",
-      "source": "Folha Gospel",
-      "url": "https://folhagospel.com/russia-decreta-pausa-combates-ucrania-festas-fim-ano/",
-      "category": "Notícias Cristãs",
-      "image_url": "https://folhagospel.com/wp-content/uploads/2026/04/image-17-e1776506788416.png",
-      "date": "2026-12-17T20:06:03+00:00",
-      "publication_date_verified": true
-    },
-    {
-      "title": "Mais de 300 detentos aceitam Jesus durante evangelismo nas prisões dos EUA",
-      "summary": "Mais de 300 detentos em presídios de Oklahoma aceitam o cristianismo e centenas são batizados em ação do ministério Victory Prison, focada na ressocialização. The post Mais de 300 detentos aceitam Jes...",
-      "source": "Folha Gospel",
-      "url": "https://folhagospel.com/mais-de-300-detentos-declaram-conversao-religiosa-em-presidios-dos-eua/",
-      "category": "Notícias Cristãs",
-      "image_url": "https://folhagospel.com/wp-content/uploads/2026/12/mais-de-300-detentos-declaram-conversao-religiosa-em-presidios-dos-eua.webp",
-      "date": "2026-12-17T19:38:56+00:00",
-      "publication_date_verified": true
-    },
-    {
-      "title": "Pastor Lamartine Posella alerta pais sobre série “O Corpo”, da Netflix",
-      "summary": "Ver esse post no Instagram Um post compartilhado por Lamartine Posella (@lamartineposella) Lamartine Posella, pastor da Yah Church, publicou neste domingo (15) um vídeo nas redes sociais com um alerta...",
-      "source": "Gospel Prime",
-      "url": "https://gospelprime.com.br/pastor-alerta-pais-serie-o-corpo-netflix-141253/",
-      "category": "Notícias Cristãs",
-      "image_url": "https://gospelprime.com.br/wp-content/uploads/Conheca-O-Corpo-serie-de-terror-com-casal-safico-inspirada-em-Carrie-A-Estranha-ReproducaoNetflix.jpg",
-      "date": "2026-12-17T18:04:45+00:00",
-      "publication_date_verified": true
-    },
-    {
-      "title": "Daniela Araújo fala de depressão e critica cristãos que espalham boatos sobre ela",
-      "summary": "Nesta segunda-feira (14), a cantora Daniela Araújo usou as redes sociais para falar sobre sua luta contra a depressão, uma tentativa de suicídio na adolescência e os ataques que diz receber na interne...",
-      "source": "Gospel Prime",
-      "url": "https://gospelprime.com.br/daniela-araujo-depressao-critica-cristaos-boatos-141250/",
-      "category": "Notícias Cristãs",
-      "image_url": "https://gospelprime.com.br/wp-content/uploads/daniela-araujo-fortaleza-07-a-1.webp",
-      "date": "2026-12-17T17:56:35+00:00",
-      "publication_date_verified": true
-    },
-    {
-      "title": "Aslan com rabo cor-de-rosa e dreadlocks gera críticas após trailer de Nárnia",
-      "summary": "Ver esse post no Instagram Um post compartilhado por Pop Corner (@oficialpopcorner) O trailer de Nárnia: O Sobrinho do Mago, lançado nesta terça-feira (15), gerou críticas ao visual do leão Aslan, per...",
-      "source": "Gospel Prime",
-      "url": "https://gospelprime.com.br/aslan-cor-de-rosa-dreadlocks-criticas-narnia-141245/",
-      "category": "Notícias Cristãs",
-      "image_url": "https://gospelprime.com.br/wp-content/uploads/HZmQJ54acAAziw_.jpg",
-      "date": "2026-12-17T17:46:03+00:00",
-      "publication_date_verified": true
-    },
-    {
-      "title": "Governo veta integralmente projeto que proibia alterações no texto da Bíblia",
-      "summary": "O Projeto de Lei 4.606/2019, que buscava impedir mudanças, adaptações, edições, cortes ou acréscimos no texto da Bíblia Sagrada, foi vetado na íntegra pelo governo federal. A decisão saiu no Diário Of...",
-      "source": "Gospel Prime",
-      "url": "https://gospelprime.com.br/governo-veta-projeto-proibia-alteracoes-biblia-141239/",
-      "category": "Notícias Cristãs",
-      "image_url": "https://gospelprime.com.br/wp-content/uploads/20261202_05450t.jpg",
-      "date": "2026-12-17T17:22:55+00:00",
+      "image_url": "https://folhagospel.com/wp-content/uploads/2026/12/Igreja_vandalismo_pichacoes_ia-e1797772152210.png",
+      "date": "2026-12-20T13:40:00+00:00",
       "publication_date_verified": true
     }
   ]
