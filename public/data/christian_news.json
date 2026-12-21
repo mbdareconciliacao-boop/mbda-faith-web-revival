@@ -1,19 +1,39 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-20T15:34:48.522296+00:00",
-  "total_articles": 1,
+  "last_updated": "2026-12-21T19:42:12.683336+00:00",
+  "total_articles": 3,
   "sources": [
-    "Folha Gospel"
+    "Radio 93 - Giro Cristão"
   ],
   "articles": [
     {
-      "title": "Onda de ataques força fechamento de igrejas e expõe ameaças contra cristãos na Europa",
-      "summary": "Igrejas na Itália, França e Alemanha precisaram fechar as portas após vandalismo e incêndios Uma sequência de ataques contra templos levou diversas igrejas na Europa a suspender temporariamente suas a...",
-      "source": "Folha Gospel",
-      "url": "https://folhagospel.com/onda-de-ataques-forca-fechamento-de-igrejas-e-expoe-ameacas-contra-cristaos-na-europa/",
+      "title": "Polícia da Nigéria prende homens que participaram da morte de 98 cristãos",
+      "summary": "Eles confessaram envolvimento nos ataques. The post Polícia da Nigéria prende homens que participaram da morte de 98 cristãos appeared first on Rádio 93FM-RJ.",
+      "source": "Radio 93 - Giro Cristão",
+      "url": "https://radio93.com.br/noticias/giro-cristao/policia-da-nigeria-prende-homens-que-participaram-da-morte-de-98-cristaos/",
       "category": "Notícias Cristãs",
-      "image_url": "https://folhagospel.com/wp-content/uploads/2026/12/Igreja_vandalismo_pichacoes_ia-e1797772152210.png",
-      "date": "2026-12-20T13:40:00+00:00",
+      "image_url": "",
+      "date": "2026-12-21T11:16:20+00:00",
+      "publication_date_verified": true
+    },
+    {
+      "title": "Jordânia enforca homens por ataque a igreja ortodoxa",
+      "summary": "Ataque aconteceu em outubro e deixou dez mortos. The post Jordânia enforca homens por ataque a igreja ortodoxa appeared first on Rádio 93FM-RJ.",
+      "source": "Radio 93 - Giro Cristão",
+      "url": "https://radio93.com.br/noticias/giro-cristao/jordania-enforca-homens-por-ataque-a-igreja-ortodoxa/",
+      "category": "Notícias Cristãs",
+      "image_url": "",
+      "date": "2026-12-21T11:11:26+00:00",
+      "publication_date_verified": true
+    },
+    {
+      "title": "Participação religiosa dos evangélicos é maior que de católicos",
+      "summary": "Dados do IBGE revelam mudança no perfil religioso do Brasil. The post Participação religiosa dos evangélicos é maior que de católicos appeared first on Rádio 93FM-RJ.",
+      "source": "Radio 93 - Giro Cristão",
+      "url": "https://radio93.com.br/noticias/giro-cristao/participacao-religiosa-dos-evangelicos-e-maior-que-de-catolicos/",
+      "category": "Notícias Cristãs",
+      "image_url": "",
+      "date": "2026-12-21T11:01:03+00:00",
       "publication_date_verified": true
     }
   ]
