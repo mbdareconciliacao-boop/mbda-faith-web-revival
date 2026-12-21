@@ -2,6 +2,21 @@
 import type { Message } from './contentCatalog.ts';
 export const youtubeMessages: Message[] = [
   {
+    "slug": "video-44385f556b465231574649",
+    "title": "Culto de Domingo | O Plano Perfeito para o Coração Refeito | 2 Coríntios 5:11-21 | Pr. Jonathas",
+    "description": "📅 **13/12/2026 – Domingo | 11h** 🎙️ **Ministração: Pr. Jonathas** 📖 **Texto principal: 2 Coríntios 5:11-21** Como Deus transforma completamente o coração e a vida de uma pessoa? A resposta está na obra de Jesus Cristo: não precisamos apenas de uma mudança superficial de comportamento, mas de uma nova vida,…",
+    "date": "21 de dezembro de 2026",
+    "dateTime": "2026-12-21T03:08:19Z",
+    "image": "https://i.ytimg.com/vi/D8_UkFR1WFI/hqdefault.jpg",
+    "imageAlt": "Culto de Domingo | O Plano Perfeito para o Coração Refeito | 2 Coríntios 5:11-21 | Pr. Jonathas",
+    "youtubeId": "D8_UkFR1WFI",
+    "source": "https://www.youtube.com/watch?v=D8_UkFR1WFI",
+    "topics": [
+      "Canal da igreja"
+    ],
+    "relatedStudies": []
+  },
+  {
     "slug": "video-5a6d4b6f63384b644f7667",
     "title": "A Palavra e os Sacramentos: Como Deus Fala à Sua Igreja | João 4:23-24 | Em Espírito e em Verdade",
     "description": "📅 **11/11/2026 – Quarta-feira | 20h** ⛪ **Ministério Bíblico da Reconciliação (MBdaR)** 📚 **Série de Estudos: Em Espírito e em Verdade** Nesta aula, damos continuidade ao estudo bíblico sobre a natureza, os princípios e a prática do culto cristão. A partir de João 4:23-24, somos conduzidos a compreender que a…",
@@ -281,21 +296,6 @@ export const youtubeMessages: Message[] = [
     "imageAlt": "unknown",
     "youtubeId": "W3rp0EPuylk",
     "source": "https://www.youtube.com/watch?v=W3rp0EPuylk",
-    "topics": [
-      "Canal da igreja"
-    ],
-    "relatedStudies": []
-  },
-  {
-    "slug": "video-63354b4369774d6e446f59",
-    "title": "A Urgência da Evangelização e o Chamado ao Discipulado | Filipenses 1:12-18 | A Missão da Igreja",
-    "description": "📖 DESCRIÇÃO 📅 Domingo | 11h Nesta ministração somos confrontados com um dos maiores desafios da igreja contemporânea: o compromisso de anunciar o Evangelho de Cristo de forma intencional, constante e fiel. Partindo do exemplo do apóstolo Paulo, especialmente em Filipenses 1, a mensagem demonstra que nenhuma…",
-    "date": "13 de julho de 2026",
-    "dateTime": "2026-07-14T01:12:32Z",
-    "image": "https://i.ytimg.com/vi/c5KCiwMnDoY/hqdefault.jpg",
-    "imageAlt": "A Urgência da Evangelização e o Chamado ao Discipulado | Filipenses 1:12-18 | A Missão da Igreja",
-    "youtubeId": "c5KCiwMnDoY",
-    "source": "https://www.youtube.com/watch?v=c5KCiwMnDoY",
     "topics": [
       "Canal da igreja"
     ],
