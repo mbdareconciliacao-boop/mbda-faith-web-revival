@@ -1,39 +1,61 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-26T16:02:26.123405+00:00",
-  "total_articles": 3,
+  "last_updated": "2026-12-28T20:38:04.937737+00:00",
+  "total_articles": 5,
   "sources": [
+    "Google News - Arqueologia Bíblica",
+    "Google News - Cristãos Perseguidos",
     "Radio 93 - Giro Cristão"
   ],
   "articles": [
     {
-      "title": "Rio de Janeiro vai receber mostra sobre Jesus",
-      "summary": "“O Nazareno Experience” começa em janeiro. The post Rio de Janeiro vai receber mostra sobre Jesus appeared first on Rádio 93FM-RJ.",
-      "source": "Radio 93 - Giro Cristão",
-      "url": "https://radio93.com.br/noticias/giro-cristao/rio-de-janeiro-vai-receber-mostra-sobre-jesus/",
-      "category": "Notícias Cristãs",
-      "image_url": "",
-      "date": "2026-12-24T11:30:02+00:00",
+      "title": "Lima-da-pérsia de 750 anos é encontrada preservada em Israel - Aventuras na História",
+      "summary": "Lima-da-pérsia de 750 anos é encontrada preservada em Israel - Aventuras na História",
+      "source": "Google News - Arqueologia Bíblica",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMDQ5WF8wbHF1NnNJVnFJbFZWT1FZMGdfa3NaUVpSdnYxZFBHOVJtb2RHZWpyX0M1M2hUbTZJWndCeUxkVjhNdGJTaEdUTUs0UGVvQUNtYTZxQl93WFJWaTRaWEM1VndlVGtZTTYxVEgyeURFMXZxUzBFZ3R3LTlYX2tMdm5CbXdtdkd0ZzJ0czVjWlVOWmxUeDAwYTExeENDZXBXc2ZwOVFSUWg4b21PcWNNb2otNkpOZXFxUEJNOA?oc=5",
+      "category": "Arqueologia e História",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "date": "2026-12-28T19:30:49+00:00",
       "publication_date_verified": true
     },
     {
-      "title": "Cerca de 14% dos cristãos acreditam que inteligência artificial pode ajudar na compreensão bíblica",
-      "summary": "Pesquisa foi realizada nos EUA. The post Cerca de 14% dos cristãos acreditam que inteligência artificial pode ajudar na compreensão bíblica appeared first on Rádio 93FM-RJ.",
-      "source": "Radio 93 - Giro Cristão",
-      "url": "https://radio93.com.br/noticias/giro-cristao/cerca-de-14-dos-cristaos-acreditam-que-inteligencia-artificial-pode-ajudar-na-compreensao-biblica/",
-      "category": "Notícias Cristãs",
-      "image_url": "",
-      "date": "2026-12-24T11:00:47+00:00",
+      "title": "Campanha leva ajuda emergencial a mil famílias cristãs na Nigéria - Portas Abertas",
+      "summary": "Campanha leva ajuda emergencial a mil famílias cristãs na Nigéria - Portas Abertas",
+      "source": "Google News - Cristãos Perseguidos",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZFN3cW9tRzNKTGppNkEzM1FKN2I0eTV0dU40c202eDRmYVZrOUdRb28wRFEwcHBCdHBKaFFyaDlzWm1fSGhfY1BKbFlLRHEyNEMzTElob205bmk3dU01Wk1FSGhDV01CMTJnVG1LMVJ5TFlvaXFSUjk3T0pTenpKMEkwVndZTjBYTlZLRlJGb1ZfcjI5WTRRY3FMTWNTMUM0a0NDNGhyb29rdktHdHRsOFB6T0hrUm1Wd3haaHVB?oc=5",
+      "category": "Igreja Perseguida",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "date": "2026-12-28T11:00:00+00:00",
       "publication_date_verified": true
     },
     {
-      "title": "Neta de Billy Graham será embaixadora dos EUA para liberdade religiosa",
-      "summary": "Líder cristã vai ocupar cargo estratégico. The post Neta de Billy Graham será embaixadora dos EUA para liberdade religiosa appeared first on Rádio 93FM-RJ.",
+      "title": "Cristãs da Ásia Central enfrentam pressão familiar para abandonar fé",
+      "summary": "Mulheres de origem muçulmana enfrentam ameaças. The post Cristãs da Ásia Central enfrentam pressão familiar para abandonar fé appeared first on Rádio 93FM-RJ.",
       "source": "Radio 93 - Giro Cristão",
-      "url": "https://radio93.com.br/noticias/giro-cristao/neta-de-billy-graham-sera-embaixadora-dos-eua-para-liberdade-religiosa/",
+      "url": "https://radio93.com.br/noticias/giro-cristao/cristas-da-asia-central-enfrentam-pressao-familiar-para-abandonar-fe/",
       "category": "Notícias Cristãs",
       "image_url": "",
-      "date": "2026-12-24T10:30:30+00:00",
+      "date": "2026-12-28T10:57:43+00:00",
+      "publication_date_verified": true
+    },
+    {
+      "title": "Refugiados norte-coreanos recebem abrigo em casas seguras de cristãos",
+      "summary": "Casas são mantidas por parceiros da Missão Portas Abertas. The post Refugiados norte-coreanos recebem abrigo em casas seguras de cristãos appeared first on Rádio 93FM-RJ.",
+      "source": "Radio 93 - Giro Cristão",
+      "url": "https://radio93.com.br/noticias/giro-cristao/refugiados-norte-coreanos-recebem-abrigo-em-casas-seguras-de-cristaos/",
+      "category": "Notícias Cristãs",
+      "image_url": "",
+      "date": "2026-12-28T10:54:50+00:00",
+      "publication_date_verified": true
+    },
+    {
+      "title": "Apoiadores do Hezbollah incendeiam árvore de Natal em Beirute",
+      "summary": "Onda de protestos bloqueou estradas para bairros cristãos. The post Apoiadores do Hezbollah incendeiam árvore de Natal em Beirute appeared first on Rádio 93FM-RJ.",
+      "source": "Radio 93 - Giro Cristão",
+      "url": "https://radio93.com.br/noticias/giro-cristao/apoiadores-do-hezbollah-incendeiam-arvore-de-natal-em-beirute/",
+      "category": "Notícias Cristãs",
+      "image_url": "",
+      "date": "2026-12-28T10:37:58+00:00",
       "publication_date_verified": true
     }
   ]
