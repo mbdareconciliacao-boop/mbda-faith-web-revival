@@ -2,6 +2,51 @@
 import type { Message } from './contentCatalog.ts';
 export const youtubeMessages: Message[] = [
   {
+    "slug": "video-746e4d4154763545395651",
+    "title": "Culto | A Fé Testada, Ensinada e Triunfante | Habacuque 1–3 | O Justo Viverá pela Fé",
+    "description": "📅 20/09/2026 – Domingo | 11h ⛪ Culto de Ministração da Palavra Nesta ministração, somos conduzidos a um panorama do livro do profeta Habacuque, contemplando três momentos fundamentais da fé: a fé testada, a fé ensinada e a fé triunfante. Habacuque apresenta um cenário marcado pela violência, injustiça, corrupção,…",
+    "date": "29 de dezembro de 2026",
+    "dateTime": "2026-12-30T01:19:56Z",
+    "image": "https://i.ytimg.com/vi/tnMATv5E9VQ/hqdefault.jpg",
+    "imageAlt": "Culto | A Fé Testada, Ensinada e Triunfante | Habacuque 1–3 | O Justo Viverá pela Fé",
+    "youtubeId": "tnMATv5E9VQ",
+    "source": "https://www.youtube.com/watch?v=tnMATv5E9VQ",
+    "topics": [
+      "Canal da igreja"
+    ],
+    "relatedStudies": []
+  },
+  {
+    "slug": "video-2d4e6573504c6a5a54526f",
+    "title": "O Princípio Regulador do Culto: A Participação da Igreja e a Música na Adoração | João 4:23-24",
+    "description": "📅 **09/12/2026 – Quarta-feira | 20h** ⛪ **Culto de Ensino – Série: Em Espírito e em Verdade** Como devemos adorar a Deus? O que significa participar verdadeiramente do culto? Qual é o papel da música, dos instrumentos e das emoções na adoração cristã? Nesta ministração, damos continuidade ao estudo sobre o…",
+    "date": "29 de dezembro de 2026",
+    "dateTime": "2026-12-30T01:19:49Z",
+    "image": "https://i.ytimg.com/vi/-NesPLjZTRo/hqdefault.jpg",
+    "imageAlt": "O Princípio Regulador do Culto: A Participação da Igreja e a Música na Adoração | João 4:23-24",
+    "youtubeId": "-NesPLjZTRo",
+    "source": "https://www.youtube.com/watch?v=-NesPLjZTRo",
+    "topics": [
+      "Canal da igreja"
+    ],
+    "relatedStudies": []
+  },
+  {
+    "slug": "video-6657644f42394172566a41",
+    "title": "O Princípio Regulador do Culto: Adoremos com Alegria | Salmo 100 | Pr. Luiz Carlos Aparício",
+    "description": "📖 DESCRIÇÃO Como devemos prestar culto a Deus? Com peso e obrigação, ou com alegria, reverência e gratidão? O Salmo 100 nos convoca a celebrar ao Senhor, servi-lo com alegria e apresentar-nos diante dele com cânticos — porque sabemos quem ele é e o que ele fez por nós. Neste culto de quarta-feira, o Pr. Luiz…",
+    "date": "29 de dezembro de 2026",
+    "dateTime": "2026-12-30T01:19:40Z",
+    "image": "https://i.ytimg.com/vi/fWdOB9ArVjA/hqdefault.jpg",
+    "imageAlt": "O Princípio Regulador do Culto: Adoremos com Alegria | Salmo 100 | Pr. Luiz Carlos Aparício",
+    "youtubeId": "fWdOB9ArVjA",
+    "source": "https://www.youtube.com/watch?v=fWdOB9ArVjA",
+    "topics": [
+      "Canal da igreja"
+    ],
+    "relatedStudies": []
+  },
+  {
     "slug": "video-44385f556b465231574649",
     "title": "Culto de Domingo | O Plano Perfeito para o Coração Refeito | 2 Coríntios 5:11-21 | Pr. Jonathas",
     "description": "📅 **13/12/2026 – Domingo | 11h** 🎙️ **Ministração: Pr. Jonathas** 📖 **Texto principal: 2 Coríntios 5:11-21** Como Deus transforma completamente o coração e a vida de uma pessoa? A resposta está na obra de Jesus Cristo: não precisamos apenas de uma mudança superficial de comportamento, mas de uma nova vida,…",
@@ -251,51 +296,6 @@ export const youtubeMessages: Message[] = [
     "imageAlt": "O Melhor Vinho Está por Vir | João 2:1-11 | A Verdadeira Alegria em Cristo",
     "youtubeId": "jtX7cmM2ol4",
     "source": "https://www.youtube.com/watch?v=jtX7cmM2ol4",
-    "topics": [
-      "Canal da igreja"
-    ],
-    "relatedStudies": []
-  },
-  {
-    "slug": "video-696b565570376551347a4d",
-    "title": "O Posicionamento da Igreja entre a Religião, o Estado e o Evangelho | Atos 22",
-    "description": "📅 05/07/2026 • Domingo | 09h00 Nesta exposição das Escrituras estudamos Atos 22, capítulo em que o apóstolo Paulo apresenta sua defesa diante da multidão em Jerusalém e das autoridades romanas. A narrativa revela como o verdadeiro Evangelho confronta tanto o sistema religioso quanto os interesses deste mundo,…",
-    "date": "14 de julho de 2026",
-    "dateTime": "2026-07-14T06:32:12Z",
-    "image": "https://i.ytimg.com/vi/ikVUp7eQ4zM/hqdefault.jpg",
-    "imageAlt": "O Posicionamento da Igreja entre a Religião, o Estado e o Evangelho | Atos 22",
-    "youtubeId": "ikVUp7eQ4zM",
-    "source": "https://www.youtube.com/watch?v=ikVUp7eQ4zM",
-    "topics": [
-      "Canal da igreja"
-    ],
-    "relatedStudies": []
-  },
-  {
-    "slug": "video-645569444638454c397141",
-    "title": "EBD | Paulo diante do Sinédrio | Atos 23 | Consciência Cristã, Coragem e Providência de Deus",
-    "description": "📖 DESCRIÇÃO 📅 Domingo | 9h | 12-07-26 Nesta Escola Bíblica Dominical, damos continuidade ao estudo do livro de Atos dos Apóstolos, analisando o julgamento do apóstolo Paulo diante do Sinédrio, conforme registrado em Atos 23. A aula inicia estabelecendo um importante contraste entre o julgamento de Jesus e o…",
-    "date": "14 de julho de 2026",
-    "dateTime": "2026-07-14T06:32:03Z",
-    "image": "https://i.ytimg.com/vi/dUiDF8EL9qA/hqdefault.jpg",
-    "imageAlt": "EBD | Paulo diante do Sinédrio | Atos 23 | Consciência Cristã, Coragem e Providência de Deus",
-    "youtubeId": "dUiDF8EL9qA",
-    "source": "https://www.youtube.com/watch?v=dUiDF8EL9qA",
-    "topics": [
-      "Canal da igreja"
-    ],
-    "relatedStudies": []
-  },
-  {
-    "slug": "video-5733727030455075796c6b",
-    "title": "unknown",
-    "description": "#CapCut Fiz este vídeo incrível com o CapCut. Abra o link para experimentar: capcut.com/tools/desktop-video-editor",
-    "date": "13 de julho de 2026",
-    "dateTime": "2026-07-14T01:14:31Z",
-    "image": "https://i.ytimg.com/vi/W3rp0EPuylk/hqdefault.jpg",
-    "imageAlt": "unknown",
-    "youtubeId": "W3rp0EPuylk",
-    "source": "https://www.youtube.com/watch?v=W3rp0EPuylk",
     "topics": [
       "Canal da igreja"
     ],
