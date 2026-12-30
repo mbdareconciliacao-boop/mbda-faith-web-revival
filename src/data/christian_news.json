@@ -1,40 +1,80 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-29T17:43:27.074705+00:00",
-  "total_articles": 3,
+  "last_updated": "2026-12-30T17:29:22.896114+00:00",
+  "total_articles": 7,
   "sources": [
     "Gospel Prime",
     "Radio 93 - Giro Cristão"
   ],
   "articles": [
     {
-      "title": "Usiel Carneiro fala da crise que o levou a deixar a Igreja Batista após 25 anos",
-      "summary": "Decisões que contrariaram costumes religiosos, disputas internas e uma crise que abalou sua saúde emocional marcaram a trajetória de Usiel Carneiro como pastor. Após 25 anos de ministério, ele deixou,...",
+      "title": "Cubanos denunciam pressão do regime para lotar marcha após ataque dos EUA",
+      "summary": "Pais, trabalhadores e usuários de redes sociais, em Cuba, denunciaram por meio de publicações, áudios e depoimentos, que o regime de Miguel Díaz-Canel teria pressionado estudantes, funcionários e a po...",
       "source": "Gospel Prime",
-      "url": "https://gospelprime.com.br/usiel-carneiro-crise-levou-deixar-igreja-batista-141293/",
+      "url": "https://gospelprime.com.br/cubanos-denunciam-pressao-regime-apos-ataque-eua-141340/",
       "category": "Notícias Cristãs",
-      "image_url": "https://gospelprime.com.br/wp-content/uploads/b2ap3_large_pastorusielcarneiro_batista_reproducao.webp",
-      "date": "2026-12-29T16:20:40+00:00",
+      "image_url": "https://gospelprime.com.br/wp-content/uploads/151e2ed535f7df86e04cc3a36e0a9aad853812dcw.jpg",
+      "date": "2026-12-30T14:06:38+00:00",
       "publication_date_verified": true
     },
     {
-      "title": "Escócia faz consulta popular sobre questões religiosas nas escolas",
-      "summary": "Canções natalinas poderão ser proibidas. The post Escócia faz consulta popular sobre questões religiosas nas escolas appeared first on Rádio 93FM-RJ.",
-      "source": "Radio 93 - Giro Cristão",
-      "url": "https://radio93.com.br/noticias/giro-cristao/escocia-faz-consulta-popular-sobre-questoes-religiosas-nas-escolas/",
+      "title": "China: 14 cristãos de igreja em Pequim estão desaparecidos após operação policial",
+      "summary": "As igrejas domésticas na China voltaram a chamar atenção. Na segunda-feira (28), a organização ChinaAid informou que 14 cristãos da House of Cypress Church, de Pequim, continuam com paradeiro desconhe...",
+      "source": "Gospel Prime",
+      "url": "https://gospelprime.com.br/china-14-cristaos-igreja-pequim-desaparecidos-141336/",
       "category": "Notícias Cristãs",
-      "image_url": "",
-      "date": "2026-12-29T11:08:47+00:00",
+      "image_url": "https://gospelprime.com.br/wp-content/uploads/1733833857_1733833852-Campanha-Presentes-China.webp",
+      "date": "2026-12-30T13:37:00+00:00",
       "publication_date_verified": true
     },
     {
-      "title": "Mais de 30 cristãos são decapitados durante missa em Moçambique",
-      "summary": "Homens armados invadiram igreja católica. The post Mais de 30 cristãos são decapitados durante missa em Moçambique appeared first on Rádio 93FM-RJ.",
+      "title": "Julliany Souza segue no topo das músicas gospel mais ouvidas do Brasil",
+      "summary": "Julliany Souza continua liderando as músicas gospel mais ouvidas do país. Na atualização desta semana do Billboard Brasil Hot 100, o medley “Ah, Jesus / Coração Igual ao Teu” está em 69º lugar no rank...",
+      "source": "Gospel Prime",
+      "url": "https://gospelprime.com.br/julliany-souza-topo-musicas-gospel-ouvidas-brasil-141332/",
+      "category": "Notícias Cristãs",
+      "image_url": "https://gospelprime.com.br/wp-content/uploads/Design-sem-nome-13-1200x600-1.webp",
+      "date": "2026-12-30T13:05:51+00:00",
+      "publication_date_verified": true
+    },
+    {
+      "title": "Neto do pastor Genival Bento entrega a vida a Cristo diante do caixão do avô",
+      "summary": "Ver esse post no Instagram Um post compartilhado por SEMADEAL OFICIAL SECRETARIA DE MISSÕES DA ASSEMBLEIA DE DEUS-AL (@semadeal_) O sepultamento do pastor e conferencista internacional Genival Bento d...",
+      "source": "Gospel Prime",
+      "url": "https://gospelprime.com.br/neto-genival-bento-entrega-cristo-caixao-avo-141327/",
+      "category": "Notícias Cristãs",
+      "image_url": "https://gospelprime.com.br/wp-content/uploads/Ismael-neto-do-pastor-Genival-Bento-aceitou-Jesus-diante-do-caixao-do-avo.-Foto-ReproducaoInstagramSEMADEAL.webp",
+      "date": "2026-12-30T12:49:25+00:00",
+      "publication_date_verified": true
+    },
+    {
+      "title": "Muçulmano se converte ao ler Bíblia sozinho",
+      "summary": "Mohammed comparou textos bíblicos com Alcorão. The post Muçulmano se converte ao ler Bíblia sozinho appeared first on Rádio 93FM-RJ.",
       "source": "Radio 93 - Giro Cristão",
-      "url": "https://radio93.com.br/noticias/giro-cristao/mais-de-30-cristaos-sao-decapitados-durante-missa-em-mocambique/",
+      "url": "https://radio93.com.br/noticias/giro-cristao/muculmano-se-converte-ao-ler-biblia-sozinho/",
       "category": "Notícias Cristãs",
       "image_url": "",
-      "date": "2026-12-29T11:06:15+00:00",
+      "date": "2026-12-30T11:17:45+00:00",
+      "publication_date_verified": true
+    },
+    {
+      "title": "Cristãos indianos sofrem vários ataques durante celebrações de Natal",
+      "summary": "Grupos extremistas hindus interromperam cultos e eventos. The post Cristãos indianos sofrem vários ataques durante celebrações de Natal appeared first on Rádio 93FM-RJ.",
+      "source": "Radio 93 - Giro Cristão",
+      "url": "https://radio93.com.br/noticias/giro-cristao/cristaos-indianos-sofreram-varios-ataques-durante-celebracoes-de-natal/",
+      "category": "Notícias Cristãs",
+      "image_url": "",
+      "date": "2026-12-30T11:14:01+00:00",
+      "publication_date_verified": true
+    },
+    {
+      "title": "Igreja troca letra de canções tradicionais de Natal por linguagem inclusiva",
+      "summary": "Canções foram cantadas na véspera de Natal. The post Igreja troca letra de canções tradicionais de Natal por linguagem inclusiva appeared first on Rádio 93FM-RJ.",
+      "source": "Radio 93 - Giro Cristão",
+      "url": "https://radio93.com.br/noticias/giro-cristao/igreja-troca-letra-de-cancoes-tradicionais-de-natal-por-linguagem-inclusiva/",
+      "category": "Notícias Cristãs",
+      "image_url": "",
+      "date": "2026-12-30T11:10:40+00:00",
       "publication_date_verified": true
     }
   ]
